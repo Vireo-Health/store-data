@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:28:44.529Z",
+  "generatedAt": "2026-11-28T22:10:04.970Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2650
+      "ratingCount": 2652
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -228,21 +228,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 771
+      "ratingCount": 772
     },
     "garden-city-medical-dispensary": {
       "name": "Garden City - 2647 8th Ave",
@@ -297,21 +286,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3768
+      "ratingCount": 3769
     },
     "belmar-medical-dispensary": {
       "name": "Lakewood - 3600 S Wadsworth",
@@ -424,18 +402,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(970) 225-5420",
       "rating": 4.1,
       "ratingCount": 652
@@ -493,18 +460,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(970) 232-9034",
       "rating": 4.6,
       "ratingCount": 59
@@ -562,18 +518,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
       "ratingCount": 430
