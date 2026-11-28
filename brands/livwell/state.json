@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:27:53.413Z",
+  "generatedAt": "2026-11-28T22:08:52.989Z",
   "stores": {
     "berthoud-dispensary": {
       "name": "Berthoud",
@@ -54,18 +54,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-344-5060",
       "rating": 4.8,
       "ratingCount": 3034
@@ -123,18 +112,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-756-2385",
       "rating": 4.9,
       "ratingCount": 1297
@@ -192,21 +170,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-756-7881",
       "rating": 4.9,
-      "ratingCount": 5435
+      "ratingCount": 5437
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -261,18 +228,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-612-4343",
       "rating": 4.8,
       "ratingCount": 1907
@@ -330,18 +286,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-484-8380",
       "rating": 4.8,
       "ratingCount": 7620
@@ -399,21 +344,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-616-6007",
       "rating": 4.6,
-      "ratingCount": 3768
+      "ratingCount": 3769
     },
     "denver-dia-dispensary": {
       "name": "Tower Road",
@@ -468,21 +402,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-524-8273",
       "rating": 4.9,
-      "ratingCount": 3871
+      "ratingCount": 3872
     },
     "uptown-denver-dispensary": {
       "name": "Uptown",
@@ -537,21 +460,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-952-9150",
       "rating": 4.7,
-      "ratingCount": 1694
+      "ratingCount": 1695
     }
   }
 }

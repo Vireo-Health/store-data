@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:27:53.413Z",
+  "generatedAt": "2026-11-28T22:08:52.989Z",
   "stores": [
     {
       "slug": "berthoud-dispensary",
@@ -67,18 +67,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -151,18 +140,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -177,7 +155,7 @@
       "state": "CO",
       "phone": "720-756-7881",
       "rating": 4.9,
-      "ratingCount": 5435,
+      "ratingCount": 5437,
       "lat": 39.6244669,
       "lng": -104.8981894,
       "shopId": "6953",
@@ -235,18 +213,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -319,18 +286,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -403,18 +359,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -429,7 +374,7 @@
       "state": "CO",
       "phone": "970-616-6007",
       "rating": 4.6,
-      "ratingCount": 3768,
+      "ratingCount": 3769,
       "lat": 40.39387019999999,
       "lng": -104.6918357,
       "shopId": "6954",
@@ -487,18 +432,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -513,7 +447,7 @@
       "state": "CO",
       "phone": "720-524-8273",
       "rating": 4.9,
-      "ratingCount": 3871,
+      "ratingCount": 3872,
       "lat": 39.8170467,
       "lng": -104.7725716,
       "shopId": "6976",
@@ -571,18 +505,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -597,7 +520,7 @@
       "state": "CO",
       "phone": "303-952-9150",
       "rating": 4.7,
-      "ratingCount": 1694,
+      "ratingCount": 1695,
       "lat": 39.7431351,
       "lng": -104.9783113,
       "shopId": "6956",
@@ -655,18 +578,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
