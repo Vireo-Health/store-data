@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:28:34.376Z",
+  "generatedAt": "2026-11-28T22:09:53.916Z",
   "stores": {
     "los-lunas": {
       "name": "Los Lunas",
@@ -54,18 +54,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 900,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 865-6635",
       "rating": 4.7,
       "ratingCount": 765
@@ -123,18 +112,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 900,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(575) 446-1438",
       "rating": 4.8,
       "ratingCount": 106
@@ -192,18 +170,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 900,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "505-295-3245",
       "rating": 4.7,
       "ratingCount": 295
@@ -261,18 +228,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 900,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 872-6150",
       "rating": 4.8,
       "ratingCount": 1142
@@ -330,18 +286,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 900,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 836-8620",
       "rating": 4.8,
       "ratingCount": 696
@@ -399,18 +344,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 900,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 293-1249",
       "rating": 4.8,
       "ratingCount": 709
