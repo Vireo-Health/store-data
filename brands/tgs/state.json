@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:29:12.685Z",
+  "generatedAt": "2026-11-28T22:10:23.858Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -54,18 +54,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-689-2347",
       "rating": 4.7,
       "ratingCount": 3380
@@ -123,18 +112,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-239-3117",
       "rating": 4.8,
       "ratingCount": 4881
@@ -192,18 +170,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-760-0287",
       "rating": 4.9,
       "ratingCount": 1065
@@ -261,21 +228,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5447
+      "ratingCount": 5449
     },
     "peoria": {
       "name": "Peoria",
@@ -330,18 +286,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-501-2370",
       "rating": 4.8,
       "ratingCount": 4859
@@ -399,18 +344,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-501-2371",
       "rating": 4.8,
       "ratingCount": 2590
@@ -468,18 +402,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-501-2393",
       "rating": 4.7,
       "ratingCount": 1413
@@ -537,21 +460,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-689-2349",
       "rating": 4.8,
-      "ratingCount": 1573
+      "ratingCount": 1574
     },
     "westminster": {
       "name": "Westminster",
@@ -606,18 +518,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-501-2378",
       "rating": 4.8,
       "ratingCount": 3938
@@ -675,18 +576,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-612-7835",
       "rating": 4.9,
       "ratingCount": 3620

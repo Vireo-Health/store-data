@@ -32,15 +32,6 @@
         "opens": "08:00",
         "closes": "23:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
-      }
     ]
   },
   "fort-collins": {
@@ -75,15 +66,6 @@
         ],
         "opens": "08:00",
         "closes": "23:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
       }
     ]
   },
@@ -120,15 +102,6 @@
         "opens": "09:00",
         "closes": "20:50"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
-      }
     ]
   },
   "malley": {
@@ -163,15 +136,6 @@
         ],
         "opens": "08:00",
         "closes": "21:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
       }
     ]
   },
@@ -222,15 +186,6 @@
         "opens": "08:00",
         "closes": "21:30"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
-      }
     ]
   },
   "potomac": {
@@ -279,15 +234,6 @@
         ],
         "opens": "08:00",
         "closes": "21:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
       }
     ]
   },
@@ -338,15 +284,6 @@
         "opens": "08:00",
         "closes": "21:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
-      }
     ]
   },
   "sheridan": {
@@ -381,15 +318,6 @@
         ],
         "opens": "08:00",
         "closes": "21:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
       }
     ]
   },
@@ -426,15 +354,6 @@
         "opens": "08:00",
         "closes": "21:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
-      }
     ]
   },
   "wewatta-st": {
@@ -469,15 +388,6 @@
         ],
         "opens": "08:00",
         "closes": "23:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
       }
     ]
   }
