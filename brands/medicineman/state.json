@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:28:55.190Z",
+  "generatedAt": "2026-11-28T22:10:14.778Z",
   "stores": {
     "aurora": {
       "name": "Aurora",
@@ -54,18 +54,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-923-3971",
       "rating": 4.7,
       "ratingCount": 3167
@@ -123,21 +112,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-301-7122",
       "rating": 4.7,
-      "ratingCount": 4151
+      "ratingCount": 4152
     },
     "longmont": {
       "name": "Longmont",
@@ -192,18 +170,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-11-26",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-204-7500",
       "rating": 4.8,
       "ratingCount": 2036

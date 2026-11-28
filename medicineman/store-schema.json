@@ -46,15 +46,6 @@
         "opens": "08:00",
         "closes": "22:00"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
-      }
     ]
   },
   "thornton": {
@@ -90,15 +81,6 @@
         "opens": "08:00",
         "closes": "23:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
-      }
     ]
   },
   "longmont": {
@@ -133,15 +115,6 @@
         ],
         "opens": "08:00",
         "closes": "22:00"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-11-26",
-        "validThrough": "2026-11-26",
-        "opens": "08:00",
-        "closes": "21:00"
       }
     ]
   }
