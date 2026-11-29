@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:10:23.858Z",
+  "generatedAt": "2026-11-29T22:10:46.025Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "970-239-3117",
       "rating": 4.8,
-      "ratingCount": 4881
+      "ratingCount": 4882
     },
     "glenwood-springs": {
       "name": "Glenwood Springs",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "720-501-2371",
       "rating": 4.8,
-      "ratingCount": 2590
+      "ratingCount": 2591
     },
     "quincy-ave": {
       "name": "Quincy Ave.",
