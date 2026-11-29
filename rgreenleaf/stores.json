@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:08:32.207Z",
+  "generatedAt": "2026-11-29T22:09:21.621Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -1323,7 +1323,7 @@
       "state": "NM",
       "phone": "(505) 522-2122",
       "rating": 4.4,
-      "ratingCount": 284,
+      "ratingCount": 285,
       "lat": 33.4373,
       "lng": -104.523,
       "shopId": "roswell",
@@ -1396,7 +1396,7 @@
       "state": "NM",
       "phone": "(505) 522-2122",
       "rating": 4.4,
-      "ratingCount": 284,
+      "ratingCount": 285,
       "lat": 33.4373,
       "lng": -104.523,
       "shopId": "roswell",

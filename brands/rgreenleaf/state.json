@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:08:32.207Z",
+  "generatedAt": "2026-11-29T22:09:21.621Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "(505) 522-2122",
       "rating": 4.4,
-      "ratingCount": 284
+      "ratingCount": 285
     },
     "dispensary-santa-fe": {
       "name": "Santa Fe",
