@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:09:21.621Z",
+  "generatedAt": "2026-12-01T05:46:41.479Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "505-217-9086",
       "rating": 4.5,
-      "ratingCount": 1217
+      "ratingCount": 1216
     },
     "dispensary-albuquerque-northeast-heights": {
       "name": "Northeast Heights",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 901
+      "ratingCount": 902
     },
     "dispensary-albuquerque-yale": {
       "name": "Yale",
