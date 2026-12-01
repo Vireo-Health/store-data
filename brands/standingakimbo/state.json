@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:10:28.398Z",
+  "generatedAt": "2026-12-01T05:48:08.074Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 774
+      "ratingCount": 777
     },
     "garden-city-medical-dispensary": {
       "name": "Garden City - 2647 8th Ave",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3771
+      "ratingCount": 3772
     },
     "belmar-medical-dispensary": {
       "name": "Lakewood - 3600 S Wadsworth",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(303) 484-8853",
       "rating": 4.9,
-      "ratingCount": 2441
+      "ratingCount": 2442
     },
     "fort-collins-smithfield-medical-dispensary": {
       "name": "Ft Collins - Smithfield",

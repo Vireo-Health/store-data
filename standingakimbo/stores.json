@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:10:28.398Z",
+  "generatedAt": "2026-12-01T05:48:08.074Z",
   "stores": [
     {
       "slug": "denver",
@@ -228,7 +228,7 @@
       "state": "CO",
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 774,
+      "ratingCount": 777,
       "lat": 40.39714,
       "lng": -104.69101,
       "shopId": "5365",
@@ -301,7 +301,7 @@
       "state": "CO",
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3771,
+      "ratingCount": 3772,
       "lat": 40.39387019999999,
       "lng": -104.6918357,
       "shopId": "6971",
@@ -374,7 +374,7 @@
       "state": "CO",
       "phone": "(303) 484-8853",
       "rating": 4.9,
-      "ratingCount": 2441,
+      "ratingCount": 2442,
       "lat": 39.6494539,
       "lng": -105.0807339,
       "shopId": "6973",
