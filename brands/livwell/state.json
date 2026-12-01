@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:09:32.213Z",
+  "generatedAt": "2026-12-01T05:46:54.832Z",
   "stores": {
     "berthoud-dispensary": {
       "name": "Berthoud",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "970-344-5060",
       "rating": 4.8,
-      "ratingCount": 3035
+      "ratingCount": 3037
     },
     "broomfield-dispensary": {
       "name": "Broomfield",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "970-616-6007",
       "rating": 4.6,
-      "ratingCount": 3771
+      "ratingCount": 3772
     },
     "denver-dia-dispensary": {
       "name": "Tower Road",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "720-524-8273",
       "rating": 4.9,
-      "ratingCount": 3873
+      "ratingCount": 3874
     },
     "uptown-denver-dispensary": {
       "name": "Uptown",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "303-952-9150",
       "rating": 4.7,
-      "ratingCount": 1695
+      "ratingCount": 1696
     }
   }
 }

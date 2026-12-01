@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:09:32.213Z",
+  "generatedAt": "2026-12-01T05:46:54.832Z",
   "stores": [
     {
       "slug": "berthoud-dispensary",
@@ -9,7 +9,7 @@
       "state": "CO",
       "phone": "970-344-5060",
       "rating": 4.8,
-      "ratingCount": 3035,
+      "ratingCount": 3037,
       "lat": 40.3113553,
       "lng": -105.0765196,
       "shopId": "6955",
@@ -374,7 +374,7 @@
       "state": "CO",
       "phone": "970-616-6007",
       "rating": 4.6,
-      "ratingCount": 3771,
+      "ratingCount": 3772,
       "lat": 40.39387019999999,
       "lng": -104.6918357,
       "shopId": "6954",
@@ -447,7 +447,7 @@
       "state": "CO",
       "phone": "720-524-8273",
       "rating": 4.9,
-      "ratingCount": 3873,
+      "ratingCount": 3874,
       "lat": 39.8170467,
       "lng": -104.7725716,
       "shopId": "6976",
@@ -520,7 +520,7 @@
       "state": "CO",
       "phone": "303-952-9150",
       "rating": 4.7,
-      "ratingCount": 1695,
+      "ratingCount": 1696,
       "lat": 39.7431351,
       "lng": -104.9783113,
       "shopId": "6956",
