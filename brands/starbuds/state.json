@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:09:41.839Z",
+  "generatedAt": "2026-12-01T05:47:17.676Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 774
+      "ratingCount": 777
     },
     "longmont-dispensary": {
       "name": "Longmont",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "(720) 389-6313",
       "rating": 4.9,
-      "ratingCount": 1719
+      "ratingCount": 1720
     },
     "niwot-dispensary": {
       "name": "Niwot",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "(719) 696-8279",
       "rating": 4.7,
-      "ratingCount": 2234
+      "ratingCount": 2235
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
