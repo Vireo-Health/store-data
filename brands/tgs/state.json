@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:48:38.971Z",
+  "generatedAt": "2026-12-02T13:07:53.962Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "720-501-2370",
       "rating": 4.8,
-      "ratingCount": 4859
+      "ratingCount": 4858
     },
     "potomac": {
       "name": "Potomac",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "720-501-2371",
       "rating": 4.8,
-      "ratingCount": 2591
+      "ratingCount": 2592
     },
     "quincy-ave": {
       "name": "Quincy Ave.",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "720-689-2349",
       "rating": 4.8,
-      "ratingCount": 1575
+      "ratingCount": 1576
     },
     "westminster": {
       "name": "Westminster",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-501-2378",
       "rating": 4.8,
-      "ratingCount": 3940
+      "ratingCount": 3941
     },
     "wewatta-st": {
       "name": "Wewatta St.",
