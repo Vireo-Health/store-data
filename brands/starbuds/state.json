@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:47:17.676Z",
+  "generatedAt": "2026-12-02T13:06:21.541Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7692
+      "ratingCount": 7693
     },
     "glendale-dispensary": {
       "name": "Glendale",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2655
+      "ratingCount": 2654
     },
     "north-denver-dispensary": {
       "name": "North Denver",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "(720) 387-8952",
       "rating": 4.9,
-      "ratingCount": 3040
+      "ratingCount": 3041
     },
     "thornton-premium-marijuana-dispensary": {
       "name": "Thornton",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 777
+      "ratingCount": 778
     },
     "longmont-dispensary": {
       "name": "Longmont",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "(719) 465-3699",
       "rating": 4.9,
-      "ratingCount": 963
+      "ratingCount": 965
     },
     "manitou-springs-dispensary": {
       "name": "Manitou Springs",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11613
+      "ratingCount": 11611
     },
     "pueblo-dispensary": {
       "name": "Pueblo",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "(719) 696-8279",
       "rating": 4.7,
-      "ratingCount": 2235
+      "ratingCount": 2224
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
