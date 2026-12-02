@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:47:30.818Z",
+  "generatedAt": "2026-12-02T13:06:33.571Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-999-0401",
       "rating": 4.7,
-      "ratingCount": 1804
+      "ratingCount": 1805
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2281
+      "ratingCount": 2284
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 430
+      "ratingCount": 431
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5724
+      "ratingCount": 5726
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "720-458-6950",
       "rating": 4.4,
-      "ratingCount": 989
+      "ratingCount": 992
     },
     "northwest-denver-dispensary": {
       "name": "Pecos",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 606
+      "ratingCount": 607
     },
     "denver-byers-place-dispensary": {
       "name": "Denver Byers Place",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "970-480-0660",
       "rating": 4.6,
-      "ratingCount": 568
+      "ratingCount": 569
     },
     "mile-high-stadium-dispensary": {
       "name": "Denver Mile High",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "303-993-7548",
       "rating": 4.8,
-      "ratingCount": 1781
+      "ratingCount": 1782
     },
     "aurora-buckley-dispensary": {
       "name": "Aurora Buckley",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2630
+      "ratingCount": 2631
     },
     "aspen-dispensary": {
       "name": "Aspen",
@@ -1101,7 +1101,7 @@
       "special": [],
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2555
+      "ratingCount": 2533
     },
     "denver-central-park-dispensary": {
       "name": "Central Park",
@@ -1159,7 +1159,7 @@
       "special": [],
       "phone": "720-573-4735",
       "rating": 4.8,
-      "ratingCount": 2095
+      "ratingCount": 2069
     },
     "log-lane-village-dispensary": {
       "name": "Log Lane",
@@ -1217,7 +1217,7 @@
       "special": [],
       "phone": "970-867-7867",
       "rating": 4.7,
-      "ratingCount": 720
+      "ratingCount": 716
     },
     "pueblo-north-dispensary": {
       "name": "North Pueblo",
@@ -1275,7 +1275,7 @@
       "special": [],
       "phone": "719-306-0042",
       "rating": 4.9,
-      "ratingCount": 2140
+      "ratingCount": 2119
     },
     "boulder-dispensary": {
       "name": "Boulder",
@@ -1449,7 +1449,7 @@
       "special": [],
       "phone": "970-225-5421",
       "rating": 4.5,
-      "ratingCount": 426
+      "ratingCount": 429
     },
     "fort-collins-smithfield-dispensary": {
       "name": "Fort Collins Smithfield",
@@ -1507,7 +1507,7 @@
       "special": [],
       "phone": "970-225-5420",
       "rating": 4.1,
-      "ratingCount": 653
+      "ratingCount": 656
     },
     "sunland-park-dispensary": {
       "name": "Sunland Park",
@@ -1623,7 +1623,7 @@
       "special": [],
       "phone": "303-758-9114",
       "rating": 4.8,
-      "ratingCount": 1790
+      "ratingCount": 1771
     }
   }
 }
