@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:48:27.729Z",
+  "generatedAt": "2026-12-02T13:07:43.025Z",
   "stores": [
     {
       "slug": "aurora",
@@ -82,7 +82,7 @@
       "state": "CO",
       "phone": "303-301-7122",
       "rating": 4.7,
-      "ratingCount": 4151,
+      "ratingCount": 4153,
       "lat": 39.8485037,
       "lng": -104.9887352,
       "shopId": "7402",
