@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:07:43.025Z",
+  "generatedAt": "2026-12-03T17:19:14.528Z",
   "stores": {
     "aurora": {
       "name": "Aurora",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-204-7500",
       "rating": 4.8,
-      "ratingCount": 2037
+      "ratingCount": 2038
     }
   }
 }
