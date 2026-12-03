@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:07:53.962Z",
+  "generatedAt": "2026-12-03T17:19:26.606Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "720-689-2347",
       "rating": 4.7,
-      "ratingCount": 3378
+      "ratingCount": 3379
     },
     "fort-collins": {
       "name": "Fort Collins",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5451
+      "ratingCount": 5452
     },
     "peoria": {
       "name": "Peoria",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "720-689-2349",
       "rating": 4.8,
-      "ratingCount": 1576
+      "ratingCount": 1578
     },
     "westminster": {
       "name": "Westminster",
