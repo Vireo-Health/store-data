@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:06:33.571Z",
+  "generatedAt": "2026-12-03T17:18:17.335Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "720-458-6950",
       "rating": 4.4,
-      "ratingCount": 992
+      "ratingCount": 993
     },
     "northwest-denver-dispensary": {
       "name": "Pecos",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 607
+      "ratingCount": 610
     },
     "denver-byers-place-dispensary": {
       "name": "Denver Byers Place",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "970-480-0660",
       "rating": 4.6,
-      "ratingCount": 569
+      "ratingCount": 573
     },
     "mile-high-stadium-dispensary": {
       "name": "Denver Mile High",
@@ -637,7 +637,7 @@
       "special": [],
       "phone": "970-315-0032",
       "rating": 4.8,
-      "ratingCount": 223
+      "ratingCount": 224
     },
     "wheat-ridge-dispensary": {
       "name": "Denver Sheridan Blvd",
@@ -753,7 +753,7 @@
       "special": [],
       "phone": "970-480-0640",
       "rating": 4.6,
-      "ratingCount": 917
+      "ratingCount": 918
     },
     "aurora-peoria-st-dispensary": {
       "name": "Aurora Peoria",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4595
+      "ratingCount": 4596
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -1043,7 +1043,7 @@
       "special": [],
       "phone": "303-484-8853",
       "rating": 4.9,
-      "ratingCount": 2442
+      "ratingCount": 2443
     },
     "cortez-dispensary": {
       "name": "Cortez",
@@ -1101,7 +1101,7 @@
       "special": [],
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2533
+      "ratingCount": 2535
     },
     "denver-central-park-dispensary": {
       "name": "Central Park",
@@ -1449,7 +1449,7 @@
       "special": [],
       "phone": "970-225-5421",
       "rating": 4.5,
-      "ratingCount": 429
+      "ratingCount": 431
     },
     "fort-collins-smithfield-dispensary": {
       "name": "Fort Collins Smithfield",
@@ -1565,7 +1565,7 @@
       "special": [],
       "phone": "575-636-2480",
       "rating": 4.8,
-      "ratingCount": 740
+      "ratingCount": 741
     },
     "denver-colorado-blvd-dispensary": {
       "name": "Colorado Blvd",
