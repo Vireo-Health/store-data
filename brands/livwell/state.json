@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:17:54.024Z",
+  "generatedAt": "2026-12-04T22:30:23.581Z",
   "stores": {
     "berthoud-dispensary": {
       "name": "Berthoud",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-756-7881",
       "rating": 4.9,
-      "ratingCount": 5443
+      "ratingCount": 5447
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "720-524-8273",
       "rating": 4.9,
-      "ratingCount": 3878
+      "ratingCount": 3881
     },
     "uptown-denver-dispensary": {
       "name": "Uptown",
