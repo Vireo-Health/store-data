@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:19:03.826Z",
+  "generatedAt": "2026-12-04T22:31:43.827Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "719-465-3699",
       "rating": 4.9,
-      "ratingCount": 966
+      "ratingCount": 968
     },
     "lakewood": {
       "name": "Lakewood",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2654
+      "ratingCount": 2653
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 779
+      "ratingCount": 780
     },
     "garden-city-medical-dispensary": {
       "name": "Garden City - 2647 8th Ave",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "(970) 225-5420",
       "rating": 4.1,
-      "ratingCount": 656
+      "ratingCount": 655
     },
     "fort-collins": {
       "name": "Fort Collins",
