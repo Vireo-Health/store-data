@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:19:14.528Z",
+  "generatedAt": "2026-12-04T22:31:54.576Z",
   "stores": {
     "aurora": {
       "name": "Aurora",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "303-301-7122",
       "rating": 4.7,
-      "ratingCount": 4153
+      "ratingCount": 4156
     },
     "longmont": {
       "name": "Longmont",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-204-7500",
       "rating": 4.8,
-      "ratingCount": 2038
+      "ratingCount": 2039
     }
   }
 }
