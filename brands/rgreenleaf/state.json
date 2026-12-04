@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:17:40.655Z",
+  "generatedAt": "2026-12-04T22:30:09.563Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "(575) 305-7944",
       "rating": 4.7,
-      "ratingCount": 224
+      "ratingCount": 225
     },
     "dispensary-clovis": {
       "name": "Clovis",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "(505) 287-5383",
       "rating": 4.7,
-      "ratingCount": 514
+      "ratingCount": 513
     },
     "dispensary-hobbs": {
       "name": "Hobbs",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "(505) 217-9101",
       "rating": 4.5,
-      "ratingCount": 482
+      "ratingCount": 483
     },
     "dispensary-roswell": {
       "name": "Roswell",
@@ -753,7 +753,7 @@
       "special": [],
       "phone": "(505) 522-3613",
       "rating": 4.7,
-      "ratingCount": 357
+      "ratingCount": 358
     }
   }
 }
