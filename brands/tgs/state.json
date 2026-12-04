@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:19:26.606Z",
+  "generatedAt": "2026-12-04T22:32:07.587Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "970-239-3117",
       "rating": 4.8,
-      "ratingCount": 4883
+      "ratingCount": 4884
     },
     "glenwood-springs": {
       "name": "Glenwood Springs",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5452
+      "ratingCount": 5456
     },
     "peoria": {
       "name": "Peoria",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "720-501-2371",
       "rating": 4.8,
-      "ratingCount": 2592
+      "ratingCount": 2593
     },
     "quincy-ave": {
       "name": "Quincy Ave.",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-501-2378",
       "rating": 4.8,
-      "ratingCount": 3941
+      "ratingCount": 3942
     },
     "wewatta-st": {
       "name": "Wewatta St.",
