@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:31:43.827Z",
+  "generatedAt": "2026-12-05T22:20:07.976Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-997-4526",
       "rating": 4.3,
-      "ratingCount": 1213
+      "ratingCount": 1214
     },
     "colorado-springs": {
       "name": "Colorado Springs",
