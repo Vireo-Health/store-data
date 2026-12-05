@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:31:30.804Z",
+  "generatedAt": "2026-12-05T22:19:49.700Z",
   "stores": [
     {
       "slug": "los-lunas",
@@ -9,7 +9,7 @@
       "state": "NM",
       "phone": "(505) 865-6635",
       "rating": 4.7,
-      "ratingCount": 765,
+      "ratingCount": 766,
       "lat": 34.8077,
       "lng": -106.7565,
       "shopId": "4377",
