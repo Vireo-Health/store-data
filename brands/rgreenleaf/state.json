@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:30:09.563Z",
+  "generatedAt": "2026-12-05T22:18:39.135Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "505-899-0511",
       "rating": 4.6,
-      "ratingCount": 635
+      "ratingCount": 636
     },
     "dispensary-grants": {
       "name": "Grants",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 540
+      "ratingCount": 539
     },
     "dispensary-las-vegas-nm": {
       "name": "Las Vegas",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "505-217-9086",
       "rating": 4.5,
-      "ratingCount": 1215
+      "ratingCount": 1216
     },
     "dispensary-albuquerque-northeast-heights": {
       "name": "Northeast Heights",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "(505) 217-9101",
       "rating": 4.5,
-      "ratingCount": 483
+      "ratingCount": 484
     },
     "dispensary-roswell": {
       "name": "Roswell",
