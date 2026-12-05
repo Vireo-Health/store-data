@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:30:51.144Z",
+  "generatedAt": "2026-12-05T22:19:20.664Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2613
+      "ratingCount": 2612
     },
     "denver-dispensary": {
       "name": "DU Denver",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2285
+      "ratingCount": 2284
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "720-505-5887",
       "rating": 4.7,
-      "ratingCount": 541
+      "ratingCount": 542
     },
     "denver-colfax-dispensary": {
       "name": "Denver Colfax",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 610
+      "ratingCount": 611
     },
     "denver-byers-place-dispensary": {
       "name": "Denver Byers Place",
@@ -753,7 +753,7 @@
       "special": [],
       "phone": "970-480-0640",
       "rating": 4.6,
-      "ratingCount": 918
+      "ratingCount": 916
     },
     "aurora-peoria-st-dispensary": {
       "name": "Aurora Peoria",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4596
+      "ratingCount": 4598
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -1623,7 +1623,7 @@
       "special": [],
       "phone": "303-758-9114",
       "rating": 4.8,
-      "ratingCount": 1771
+      "ratingCount": 1772
     }
   }
 }
