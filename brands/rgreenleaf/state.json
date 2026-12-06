@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:18:39.135Z",
+  "generatedAt": "2026-12-06T22:22:13.583Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "(575) 305-7944",
       "rating": 4.7,
-      "ratingCount": 225
+      "ratingCount": 226
     },
     "dispensary-clovis": {
       "name": "Clovis",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "505-899-0511",
       "rating": 4.6,
-      "ratingCount": 636
+      "ratingCount": 637
     },
     "dispensary-grants": {
       "name": "Grants",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "(505) 217-9103",
       "rating": 4.8,
-      "ratingCount": 205
+      "ratingCount": 206
     },
     "dispensary-las-cruces": {
       "name": "Las Cruces",
