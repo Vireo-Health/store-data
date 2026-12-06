@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:20:07.976Z",
+  "generatedAt": "2026-12-06T22:23:40.928Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2653
+      "ratingCount": 2654
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 780
+      "ratingCount": 781
     },
     "garden-city-medical-dispensary": {
       "name": "Garden City - 2647 8th Ave",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3776
+      "ratingCount": 3777
     },
     "belmar-medical-dispensary": {
       "name": "Lakewood - 3600 S Wadsworth",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 431
+      "ratingCount": 432
     }
   }
 }
