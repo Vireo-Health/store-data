@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:23:40.928Z",
+  "generatedAt": "2026-12-08T04:24:50.044Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-997-4526",
       "rating": 4.3,
-      "ratingCount": 1214
+      "ratingCount": 1213
     },
     "colorado-springs": {
       "name": "Colorado Springs",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3777
+      "ratingCount": 3776
     },
     "belmar-medical-dispensary": {
       "name": "Lakewood - 3600 S Wadsworth",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(303) 484-8853",
       "rating": 4.9,
-      "ratingCount": 2443
+      "ratingCount": 2444
     },
     "fort-collins-smithfield-medical-dispensary": {
       "name": "Ft Collins - Smithfield",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "(970) 225-5420",
       "rating": 4.1,
-      "ratingCount": 655
+      "ratingCount": 656
     },
     "fort-collins": {
       "name": "Fort Collins",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 432
+      "ratingCount": 431
     }
   }
 }
