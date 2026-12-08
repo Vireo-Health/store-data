@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:23:51.832Z",
+  "generatedAt": "2026-12-08T04:25:00.946Z",
   "stores": {
     "aurora": {
       "name": "Aurora",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-923-3971",
       "rating": 4.7,
-      "ratingCount": 3167
+      "ratingCount": 3166
     },
     "thornton": {
       "name": "Thornton",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-204-7500",
       "rating": 4.8,
-      "ratingCount": 2039
+      "ratingCount": 2040
     }
   }
 }
