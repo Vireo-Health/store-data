@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:22:13.583Z",
+  "generatedAt": "2026-12-08T04:23:32.663Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 539
+      "ratingCount": 538
     },
     "dispensary-las-vegas-nm": {
       "name": "Las Vegas",
@@ -637,7 +637,7 @@
       "special": [],
       "phone": "505-962-2161",
       "rating": 4.3,
-      "ratingCount": 198
+      "ratingCount": 199
     },
     "dispensary-albuquerque-west-side": {
       "name": "Westside",

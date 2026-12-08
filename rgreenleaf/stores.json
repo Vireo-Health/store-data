@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:22:13.583Z",
+  "generatedAt": "2026-12-08T04:23:32.663Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -739,7 +739,7 @@
       "state": "NM",
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 539,
+      "ratingCount": 538,
       "lat": 32.3199,
       "lng": -106.7637,
       "shopId": "las-cruces",
@@ -812,7 +812,7 @@
       "state": "NM",
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 539,
+      "ratingCount": 538,
       "lat": 32.3199,
       "lng": -106.7637,
       "shopId": "las-cruces",
@@ -1469,7 +1469,7 @@
       "state": "NM",
       "phone": "505-962-2161",
       "rating": 4.3,
-      "ratingCount": 198,
+      "ratingCount": 199,
       "lat": 35.6619,
       "lng": -105.9613,
       "shopId": "santa-fe",
@@ -1542,7 +1542,7 @@
       "state": "NM",
       "phone": "505-962-2161",
       "rating": 4.3,
-      "ratingCount": 198,
+      "ratingCount": 199,
       "lat": 35.6619,
       "lng": -105.9613,
       "shopId": "santa-fe",
