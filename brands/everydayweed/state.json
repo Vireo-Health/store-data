@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:22:58.670Z",
+  "generatedAt": "2026-12-08T04:24:15.104Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2612
+      "ratingCount": 2613
     },
     "denver-dispensary": {
       "name": "DU Denver",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 432
+      "ratingCount": 431
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 611
+      "ratingCount": 613
     },
     "denver-byers-place-dispensary": {
       "name": "Denver Byers Place",
@@ -637,7 +637,7 @@
       "special": [],
       "phone": "970-315-0032",
       "rating": 4.8,
-      "ratingCount": 224
+      "ratingCount": 225
     },
     "wheat-ridge-dispensary": {
       "name": "Denver Sheridan Blvd",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1157
+      "ratingCount": 1158
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -1043,7 +1043,7 @@
       "special": [],
       "phone": "303-484-8853",
       "rating": 4.9,
-      "ratingCount": 2443
+      "ratingCount": 2444
     },
     "cortez-dispensary": {
       "name": "Cortez",
@@ -1449,7 +1449,7 @@
       "special": [],
       "phone": "970-225-5421",
       "rating": 4.5,
-      "ratingCount": 431
+      "ratingCount": 433
     },
     "fort-collins-smithfield-dispensary": {
       "name": "Fort Collins Smithfield",
@@ -1507,7 +1507,7 @@
       "special": [],
       "phone": "970-225-5420",
       "rating": 4.1,
-      "ratingCount": 655
+      "ratingCount": 656
     },
     "sunland-park-dispensary": {
       "name": "Sunland Park",
