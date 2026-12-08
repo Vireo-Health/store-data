@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:23:29.246Z",
+  "generatedAt": "2026-12-08T04:24:40.089Z",
   "stores": [
     {
       "slug": "los-lunas",
@@ -81,8 +81,8 @@
       "city": "Las Cruces",
       "state": "NM",
       "phone": "(575) 446-1438",
-      "rating": 4.8,
-      "ratingCount": 106,
+      "rating": 4.7,
+      "ratingCount": 107,
       "lat": 32.352,
       "lng": -106.723,
       "shopId": "5918",
