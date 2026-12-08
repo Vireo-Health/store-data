@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:22:44.851Z",
+  "generatedAt": "2026-12-08T04:23:59.562Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7695
+      "ratingCount": 7698
     },
     "glendale-dispensary": {
       "name": "Glendale",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2852
+      "ratingCount": 2850
     },
     "highlands-dispensary": {
       "name": "Highlands",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "(720) 387-8952",
       "rating": 4.9,
-      "ratingCount": 3044
+      "ratingCount": 3045
     },
     "thornton-premium-marijuana-dispensary": {
       "name": "Thornton",
@@ -637,7 +637,7 @@
       "special": [],
       "phone": "(303) 651-0709",
       "rating": 4.8,
-      "ratingCount": 1310
+      "ratingCount": 1311
     },
     "louisville-dispensary": {
       "name": "Louisville",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "(719) 696-8279",
       "rating": 4.7,
-      "ratingCount": 2218
+      "ratingCount": 2219
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
