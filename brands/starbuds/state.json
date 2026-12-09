@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:23:59.562Z",
+  "generatedAt": "2026-12-09T01:18:43.429Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 1994
+      "ratingCount": 1996
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2654
+      "ratingCount": 2656
     },
     "north-denver-dispensary": {
       "name": "North Denver",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 781
+      "ratingCount": 782
     },
     "longmont-dispensary": {
       "name": "Longmont",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11615
+      "ratingCount": 11616
     },
     "pueblo-dispensary": {
       "name": "Pueblo",
@@ -985,7 +985,7 @@
       "special": [],
       "phone": "(719) 547-1009",
       "rating": 4.9,
-      "ratingCount": 1826
+      "ratingCount": 1827
     }
   }
 }
