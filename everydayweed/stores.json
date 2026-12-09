@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:18:55.134Z",
+  "generatedAt": "2026-12-09T16:33:58.259Z",
   "stores": [
     {
       "slug": "dispensary-commerce-city",
@@ -301,7 +301,7 @@
       "state": "CO",
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5730,
+      "ratingCount": 5729,
       "lat": 39.8602127,
       "lng": -105.024465,
       "shopId": "4499",
@@ -447,7 +447,7 @@
       "state": "CO",
       "phone": "303-429-9196",
       "rating": 4.9,
-      "ratingCount": 3757,
+      "ratingCount": 3758,
       "lat": 39.782,
       "lng": -105.0147,
       "shopId": "1761",
@@ -739,7 +739,7 @@
       "state": "CO",
       "phone": "970-315-0032",
       "rating": 4.8,
-      "ratingCount": 225,
+      "ratingCount": 224,
       "lat": 39.7461,
       "lng": -105.0257,
       "shopId": "7021",
@@ -812,7 +812,7 @@
       "state": "CO",
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1159,
+      "ratingCount": 1161,
       "lat": 39.7731,
       "lng": -105.0534,
       "shopId": "412",
@@ -885,7 +885,7 @@
       "state": "CO",
       "phone": "970-480-0640",
       "rating": 4.6,
-      "ratingCount": 916,
+      "ratingCount": 917,
       "lat": 39.7523,
       "lng": -105.0536,
       "shopId": "457",
@@ -1104,7 +1104,7 @@
       "state": "CO",
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2631,
+      "ratingCount": 2630,
       "lat": 39.7613559,
       "lng": -104.9820442,
       "shopId": "6963",
@@ -1323,7 +1323,7 @@
       "state": "CO",
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2536,
+      "ratingCount": 2534,
       "lat": 37.3486219,
       "lng": -108.5624767,
       "shopId": "6961",
@@ -1396,7 +1396,7 @@
       "state": "CO",
       "phone": "720-573-4735",
       "rating": 4.8,
-      "ratingCount": 2070,
+      "ratingCount": 2069,
       "lat": 39.771911,
       "lng": -104.9080879,
       "shopId": "6964",
@@ -1542,7 +1542,7 @@
       "state": "CO",
       "phone": "719-306-0042",
       "rating": 4.9,
-      "ratingCount": 2120,
+      "ratingCount": 2117,
       "lat": 38.3475258,
       "lng": -104.6212597,
       "shopId": "6962",
@@ -2044,6 +2044,152 @@
       "type": null,
       "storeId": null,
       "storeUrl": "/stores/denver-colorado-blvd-dispensary/"
+    },
+    {
+      "slug": "pueblo-dispensary",
+      "name": "Pueblo Thatcher",
+      "address": "4305 Thatcher Ave",
+      "city": "Pueblo",
+      "state": "CO",
+      "phone": "719-696-8279",
+      "rating": 4.7,
+      "ratingCount": 2218,
+      "lat": 38.2585762,
+      "lng": -104.6661711,
+      "shopId": "4651",
+      "timezone": "America/Denver",
+      "hours": "Mon-Sat 9am-10:45pm, Sun 9am-9pm",
+      "hoursDotted": "Mon–Sat 9am–10:45pm · Sun 9am–9pm",
+      "week": [
+        [
+          {
+            "open": 540,
+            "close": 1260,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ]
+      ],
+      "special": [],
+      "showInMap": true,
+      "id": null,
+      "type": null,
+      "storeId": null,
+      "storeUrl": "/stores/pueblo-dispensary/"
+    },
+    {
+      "slug": "south-boulder-dispensary",
+      "name": "South Boulder",
+      "address": "5190 S Boulder Rd",
+      "city": "Boulder",
+      "state": "CO",
+      "phone": "303-499-2898",
+      "rating": 4.9,
+      "ratingCount": 545,
+      "lat": 39.9854831,
+      "lng": -105.2293785,
+      "shopId": "3596",
+      "timezone": "America/Denver",
+      "hours": "Daily 8am-9:45pm",
+      "hoursDotted": "Daily 8am–9:45pm",
+      "week": [
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ]
+      ],
+      "special": [],
+      "showInMap": true,
+      "id": null,
+      "type": null,
+      "storeId": null,
+      "storeUrl": "/stores/south-boulder-dispensary/"
     }
   ]
 }

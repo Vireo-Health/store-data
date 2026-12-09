@@ -992,5 +992,82 @@
         "closes": "23:59"
       }
     ]
+  },
+  "pueblo-dispensary": {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Every Day Weed Pueblo Thatcher",
+    "url": "https://everydayweed.com/stores/pueblo-dispensary/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4305 Thatcher Ave",
+      "addressLocality": "Pueblo",
+      "addressRegion": "CO",
+      "addressCountry": "US"
+    },
+    "telephone": "719-696-8279",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 38.2585762,
+      "longitude": -104.6661711
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "22:45"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "21:00"
+      }
+    ]
+  },
+  "south-boulder-dispensary": {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Every Day Weed South Boulder",
+    "url": "https://everydayweed.com/stores/south-boulder-dispensary/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5190 S Boulder Rd",
+      "addressLocality": "Boulder",
+      "addressRegion": "CO",
+      "addressCountry": "US"
+    },
+    "telephone": "303-499-2898",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 39.9854831,
+      "longitude": -105.2293785
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "21:45"
+      }
+    ]
   }
 }

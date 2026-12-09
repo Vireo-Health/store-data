@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:18:55.134Z",
+  "generatedAt": "2026-12-09T16:33:58.259Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5730
+      "ratingCount": 5729
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "303-429-9196",
       "rating": 4.9,
-      "ratingCount": 3757
+      "ratingCount": 3758
     },
     "capitol-hill-dispensary": {
       "name": "Denver Capitol Hill",
@@ -637,7 +637,7 @@
       "special": [],
       "phone": "970-315-0032",
       "rating": 4.8,
-      "ratingCount": 225
+      "ratingCount": 224
     },
     "wheat-ridge-dispensary": {
       "name": "Denver Sheridan Blvd",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1159
+      "ratingCount": 1161
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -753,7 +753,7 @@
       "special": [],
       "phone": "970-480-0640",
       "rating": 4.6,
-      "ratingCount": 916
+      "ratingCount": 917
     },
     "aurora-peoria-st-dispensary": {
       "name": "Aurora Peoria",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2631
+      "ratingCount": 2630
     },
     "aspen-dispensary": {
       "name": "Aspen",
@@ -1101,7 +1101,7 @@
       "special": [],
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2536
+      "ratingCount": 2534
     },
     "denver-central-park-dispensary": {
       "name": "Central Park",
@@ -1159,7 +1159,7 @@
       "special": [],
       "phone": "720-573-4735",
       "rating": 4.8,
-      "ratingCount": 2070
+      "ratingCount": 2069
     },
     "log-lane-village-dispensary": {
       "name": "Log Lane",
@@ -1275,7 +1275,7 @@
       "special": [],
       "phone": "719-306-0042",
       "rating": 4.9,
-      "ratingCount": 2120
+      "ratingCount": 2117
     },
     "boulder-dispensary": {
       "name": "Boulder",
@@ -1624,6 +1624,122 @@
       "phone": "303-758-9114",
       "rating": 4.8,
       "ratingCount": 1772
+    },
+    "pueblo-dispensary": {
+      "name": "Pueblo Thatcher",
+      "week": [
+        [
+          {
+            "open": 540,
+            "close": 1260,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 540,
+            "close": 1365,
+            "closesNextDay": false
+          }
+        ]
+      ],
+      "special": [],
+      "phone": "719-696-8279",
+      "rating": 4.7,
+      "ratingCount": 2218
+    },
+    "south-boulder-dispensary": {
+      "name": "South Boulder",
+      "week": [
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ],
+        [
+          {
+            "open": 480,
+            "close": 1305,
+            "closesNextDay": false
+          }
+        ]
+      ],
+      "special": [],
+      "phone": "303-499-2898",
+      "rating": 4.9,
+      "ratingCount": 545
     }
   }
 }
