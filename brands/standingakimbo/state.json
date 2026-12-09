@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:24:50.044Z",
+  "generatedAt": "2026-12-09T01:19:40.118Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2654
+      "ratingCount": 2656
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 781
+      "ratingCount": 782
     },
     "garden-city-medical-dispensary": {
       "name": "Garden City - 2647 8th Ave",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 431
+      "ratingCount": 432
     }
   }
 }
