@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:24:15.104Z",
+  "generatedAt": "2026-12-09T01:18:55.134Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2284
+      "ratingCount": 2285
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 431
+      "ratingCount": 432
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5729
+      "ratingCount": 5730
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1158
+      "ratingCount": 1159
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "303-993-7548",
       "rating": 4.8,
-      "ratingCount": 1783
+      "ratingCount": 1784
     },
     "aurora-buckley-dispensary": {
       "name": "Aurora Buckley",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4598
+      "ratingCount": 4599
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -1217,7 +1217,7 @@
       "special": [],
       "phone": "970-867-7867",
       "rating": 4.7,
-      "ratingCount": 716
+      "ratingCount": 717
     },
     "pueblo-north-dispensary": {
       "name": "North Pueblo",
@@ -1275,7 +1275,7 @@
       "special": [],
       "phone": "719-306-0042",
       "rating": 4.9,
-      "ratingCount": 2119
+      "ratingCount": 2120
     },
     "boulder-dispensary": {
       "name": "Boulder",
