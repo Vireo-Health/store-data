@@ -347,25 +347,6 @@
       ]
     },
     {
-      "slug": "pueblo-dispensary",
-      "name": "Pueblo",
-      "webflowItemId": "691679b5bebf4e7e71315ea6",
-      "placeId": "ChIJj_jql3CYE4cRTFuej8SBaUE",
-      "googleBusinessLink": "https://maps.app.goo.gl/YMH9aS1GnsxHFyf17",
-      "googleSearchQuery": "Star Buds Pueblo 4305 Thatcher Ave, Pueblo, CO 81005",
-      "timezone": "America/Denver",
-      "shopId": "4651",
-      "city": "Pueblo",
-      "state": "CO",
-      "address": "4305 Thatcher Ave",
-      "phone": "(719) 696-8279",
-      "lat": 38.25845,
-      "lng": -104.66591,
-      "showInStoreFinder": true,
-      "showInMap": true,
-      "variants": []
-    },
-    {
       "slug": "pueblo-west-dispensary",
       "name": "Pueblo West",
       "webflowItemId": "69166ae0b3d5ba2fec21fba9",

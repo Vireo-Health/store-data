@@ -644,6 +644,29 @@
       "showInStoreFinder": true,
       "showInMap": true,
       "variants": []
+    },
+    {
+      "slug": "pueblo-dispensary",
+      "name": "Pueblo Thatcher",
+      "webflowItemId": "6b1967ba501c100a111f6ec0",
+      "placeId": "ChIJj_jql3CYE4cRTFuej8SBaUE",
+      "resolveNameAllow": [
+        "Star Buds"
+      ],
+      "resolveNameAllowReason": "Cut over from Star Buds 2026-12; the Google listing (4305 Thatcher Ave) is the live store's listing and may still carry the old brand until the rename propagates.",
+      "googleBusinessLink": "https://maps.app.goo.gl/YMH9aS1GnsxHFyf17",
+      "googleSearchQuery": "Every Day Weed Pueblo Thatcher 4305 Thatcher Ave, Pueblo, CO 81005",
+      "timezone": "America/Denver",
+      "shopId": "4651",
+      "city": "Pueblo",
+      "state": "CO",
+      "address": "4305 Thatcher Ave",
+      "phone": "719-696-8279",
+      "lat": 38.2585762,
+      "lng": -104.6661711,
+      "showInStoreFinder": true,
+      "showInMap": true,
+      "variants": []
     }
   ]
 }

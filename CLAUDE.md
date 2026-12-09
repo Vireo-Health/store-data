@@ -128,7 +128,7 @@ README.md has the step list. What it doesn't say:
 - **everydayweed** (future): inherits R.Greenleaf's former Sunland Park store —
   Place ID `ChIJNb7BIST53YYReAfFj_8WD6I` already resolved; page copy for it is
   archived in R.Greenleaf's Webflow Stores collection (item, not deleted).
-- **starbuds**: onboarded 2026-08-05. 17 CO storefronts; site repo
+- **starbuds**: onboarded 2026-08-05. CO storefronts; site repo
   Coastal-Division/schwazze-SB holds the embeds. Canonical domain is
   starbudscolorado.com — that is what the Google listings point at and what
   `site.org.url` must stay set to (starbuds.us also resolves, but pointing
@@ -149,8 +149,9 @@ README.md has the step list. What it doesn't say:
   Remaining data quirk: Colorado Springs and draft DU Med both claim Jane
   1757. The former SB
   stores converted to Everyday Weed (Aurora North, Boulder, Brighton,
-  Federal Heights, Pecos–Hwy 36, DU) still exist as CMS items but are
-  deliberately NOT in the roster.
+  Federal Heights, Pecos–Hwy 36, DU, and Pueblo at 4305 Thatcher Ave, cut
+  over 2026-12-09) still exist as CMS items but are deliberately NOT in the
+  roster.
 - **standingakimbo**: 9 stores, and the one brand where sharing another
   brand's Google listing is CORRECT. It is a medical brand: seven of the nine
   are med counters or popups trading inside another brand's dispensary, with
