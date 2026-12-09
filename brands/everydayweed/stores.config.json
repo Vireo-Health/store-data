@@ -667,6 +667,29 @@
       "showInStoreFinder": true,
       "showInMap": true,
       "variants": []
+    },
+    {
+      "slug": "south-boulder-dispensary",
+      "name": "South Boulder",
+      "webflowItemId": "6aff06bd47122ff1b6aa01dc",
+      "placeId": "ChIJ80rsaMPta4cRkUTZU9I-N44",
+      "resolveNameAllow": [
+        "Emerald Fields"
+      ],
+      "resolveNameAllowReason": "Cut over from Emerald Fields 2026-11; the Google listing (5190 S Boulder Rd) may still carry the old brand until the rename propagates.",
+      "googleBusinessLink": "https://www.google.com/maps/place/?q=place_id:ChIJ80rsaMPta4cRkUTZU9I-N44",
+      "googleSearchQuery": "Every Day Weed South Boulder 5190 S Boulder Rd, Boulder, CO 80303",
+      "timezone": "America/Denver",
+      "shopId": "3596",
+      "city": "Boulder",
+      "state": "CO",
+      "address": "5190 S Boulder Rd",
+      "phone": "303-499-2898",
+      "lat": 39.9854831,
+      "lng": -105.2293785,
+      "showInStoreFinder": true,
+      "showInMap": true,
+      "variants": []
     }
   ]
 }
