@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:25:12.251Z",
+  "generatedAt": "2026-12-09T01:20:00.806Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "720-501-2371",
       "rating": 4.8,
-      "ratingCount": 2595
+      "ratingCount": 2596
     },
     "quincy-ave": {
       "name": "Quincy Ave.",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "720-501-2393",
       "rating": 4.7,
-      "ratingCount": 1413
+      "ratingCount": 1416
     },
     "sheridan": {
       "name": "Sheridan",
