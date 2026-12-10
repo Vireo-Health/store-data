@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:19:40.118Z",
+  "generatedAt": "2026-12-10T05:43:21.528Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-997-4526",
       "rating": 4.3,
-      "ratingCount": 1213
+      "ratingCount": 1214
     },
     "colorado-springs": {
       "name": "Colorado Springs",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2656
+      "ratingCount": 2657
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(303) 484-8853",
       "rating": 4.9,
-      "ratingCount": 2444
+      "ratingCount": 2445
     },
     "fort-collins-smithfield-medical-dispensary": {
       "name": "Ft Collins - Smithfield",
