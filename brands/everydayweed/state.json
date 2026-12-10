@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:33:58.259Z",
+  "generatedAt": "2026-12-10T05:42:47.122Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-999-0401",
       "rating": 4.7,
-      "ratingCount": 1805
+      "ratingCount": 1809
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "720-458-6950",
       "rating": 4.4,
-      "ratingCount": 993
+      "ratingCount": 994
     },
     "northwest-denver-dispensary": {
       "name": "Pecos",
@@ -753,7 +753,7 @@
       "special": [],
       "phone": "970-480-0640",
       "rating": 4.6,
-      "ratingCount": 917
+      "ratingCount": 918
     },
     "aurora-peoria-st-dispensary": {
       "name": "Aurora Peoria",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2630
+      "ratingCount": 2632
     },
     "aspen-dispensary": {
       "name": "Aspen",
@@ -985,7 +985,7 @@
       "special": [],
       "phone": "970-429-4365",
       "rating": 4.4,
-      "ratingCount": 229
+      "ratingCount": 231
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -1043,7 +1043,7 @@
       "special": [],
       "phone": "303-484-8853",
       "rating": 4.9,
-      "ratingCount": 2444
+      "ratingCount": 2445
     },
     "cortez-dispensary": {
       "name": "Cortez",
