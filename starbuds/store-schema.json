@@ -524,48 +524,6 @@
       }
     ]
   },
-  "pueblo-dispensary": {
-    "@context": "https://schema.org",
-    "@type": "Store",
-    "name": "Star Buds Pueblo",
-    "url": "https://starbudscolorado.com/stores/pueblo-dispensary/",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "4305 Thatcher Ave",
-      "addressLocality": "Pueblo",
-      "addressRegion": "CO",
-      "addressCountry": "US"
-    },
-    "telephone": "(719) 696-8279",
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 38.25845,
-      "longitude": -104.66591
-    },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday"
-        ],
-        "opens": "09:00",
-        "closes": "22:45"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Sunday"
-        ],
-        "opens": "09:00",
-        "closes": "21:00"
-      }
-    ]
-  },
   "pueblo-west-dispensary": {
     "@context": "https://schema.org",
     "@type": "Store",

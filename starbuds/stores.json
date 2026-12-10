@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:18:43.429Z",
+  "generatedAt": "2026-12-10T05:42:35.259Z",
   "stores": [
     {
       "slug": "south-aurora-quincy-ave",
@@ -301,7 +301,7 @@
       "state": "CO",
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 1996,
+      "ratingCount": 1997,
       "lat": 39.77658,
       "lng": -105.04804,
       "shopId": "1765",
@@ -374,7 +374,7 @@
       "state": "CO",
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 1996,
+      "ratingCount": 1997,
       "lat": 39.77658,
       "lng": -105.04804,
       "shopId": "1765",
@@ -447,7 +447,7 @@
       "state": "CO",
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2656,
+      "ratingCount": 2657,
       "lat": 39.71166,
       "lng": -105.082,
       "shopId": "5590",
@@ -520,7 +520,7 @@
       "state": "CO",
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2656,
+      "ratingCount": 2657,
       "lat": 39.71166,
       "lng": -105.082,
       "shopId": "5590",
@@ -593,7 +593,7 @@
       "state": "CO",
       "phone": "(720) 387-8952",
       "rating": 4.9,
-      "ratingCount": 3045,
+      "ratingCount": 3046,
       "lat": 39.78171,
       "lng": -104.96656,
       "shopId": "455",
@@ -666,7 +666,7 @@
       "state": "CO",
       "phone": "970-480-0685",
       "rating": 4.5,
-      "ratingCount": 1247,
+      "ratingCount": 1249,
       "lat": 39.92844,
       "lng": -104.92636,
       "shopId": "413",
@@ -1316,79 +1316,6 @@
       "storeUrl": "/stores/manitou-springs-medical-dispensary/"
     },
     {
-      "slug": "pueblo-dispensary",
-      "name": "Pueblo",
-      "address": "4305 Thatcher Ave",
-      "city": "Pueblo",
-      "state": "CO",
-      "phone": "(719) 696-8279",
-      "rating": 4.7,
-      "ratingCount": 2219,
-      "lat": 38.25845,
-      "lng": -104.66591,
-      "shopId": "4651",
-      "timezone": "America/Denver",
-      "hours": "Mon-Sat 9am-10:45pm, Sun 9am-9pm",
-      "hoursDotted": "Mon–Sat 9am–10:45pm · Sun 9am–9pm",
-      "week": [
-        [
-          {
-            "open": 540,
-            "close": 1260,
-            "closesNextDay": false
-          }
-        ],
-        [
-          {
-            "open": 540,
-            "close": 1365,
-            "closesNextDay": false
-          }
-        ],
-        [
-          {
-            "open": 540,
-            "close": 1365,
-            "closesNextDay": false
-          }
-        ],
-        [
-          {
-            "open": 540,
-            "close": 1365,
-            "closesNextDay": false
-          }
-        ],
-        [
-          {
-            "open": 540,
-            "close": 1365,
-            "closesNextDay": false
-          }
-        ],
-        [
-          {
-            "open": 540,
-            "close": 1365,
-            "closesNextDay": false
-          }
-        ],
-        [
-          {
-            "open": 540,
-            "close": 1365,
-            "closesNextDay": false
-          }
-        ]
-      ],
-      "special": [],
-      "showInMap": true,
-      "id": null,
-      "type": null,
-      "storeId": null,
-      "storeUrl": "/stores/pueblo-dispensary/"
-    },
-    {
       "slug": "pueblo-west-dispensary",
       "name": "Pueblo West",
       "address": "428 S McCulloch Blvd",
@@ -1396,7 +1323,7 @@
       "state": "CO",
       "phone": "(719) 547-1009",
       "rating": 4.9,
-      "ratingCount": 1827,
+      "ratingCount": 1829,
       "lat": 38.30025,
       "lng": -104.76513,
       "shopId": "1089",
