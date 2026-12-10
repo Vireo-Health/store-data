@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:19:18.823Z",
+  "generatedAt": "2026-12-10T05:43:11.144Z",
   "stores": {
     "los-lunas": {
       "name": "Los Lunas",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "(505) 865-6635",
       "rating": 4.7,
-      "ratingCount": 766
+      "ratingCount": 767
     },
     "las-cruces-north": {
       "name": "Las Cruces North",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "505-295-3245",
       "rating": 4.6,
-      "ratingCount": 296
+      "ratingCount": 297
     },
     "uptown": {
       "name": "Uptown",
