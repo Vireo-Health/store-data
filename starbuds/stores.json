@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:42:35.259Z",
+  "generatedAt": "2026-12-10T20:08:39.949Z",
   "stores": [
     {
       "slug": "south-aurora-quincy-ave",
@@ -659,7 +659,7 @@
       "storeUrl": "/stores/north-denver-dispensary/"
     },
     {
-      "slug": "thornton-premium-marijuana-dispensary",
+      "slug": "thornton-dispensary",
       "name": "Thornton",
       "address": "5823 E 128th Ave",
       "city": "Thornton",
@@ -729,7 +729,7 @@
       "id": null,
       "type": null,
       "storeId": null,
-      "storeUrl": "/stores/thornton-premium-marijuana-dispensary/"
+      "storeUrl": "/stores/thornton-dispensary/"
     },
     {
       "slug": "fort-collins-dispensary",
@@ -812,7 +812,7 @@
       "state": "CO",
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 782,
+      "ratingCount": 783,
       "lat": 40.39714,
       "lng": -104.69101,
       "shopId": "5364",
@@ -1104,7 +1104,7 @@
       "state": "CO",
       "phone": "(719) 465-3699",
       "rating": 4.9,
-      "ratingCount": 968,
+      "ratingCount": 969,
       "lat": 38.83405,
       "lng": -104.81498,
       "shopId": "1757",
@@ -1177,7 +1177,7 @@
       "state": "CO",
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11616,
+      "ratingCount": 11617,
       "lat": 38.85694,
       "lng": -104.89006,
       "shopId": "601",
@@ -1250,7 +1250,7 @@
       "state": "CO",
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11616,
+      "ratingCount": 11617,
       "lat": 38.85694,
       "lng": -104.89006,
       "shopId": "601",

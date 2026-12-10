@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:42:35.259Z",
+  "generatedAt": "2026-12-10T20:08:39.949Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 782
+      "ratingCount": 783
     },
     "longmont-dispensary": {
       "name": "Longmont",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "(719) 465-3699",
       "rating": 4.9,
-      "ratingCount": 968
+      "ratingCount": 969
     },
     "manitou-springs-dispensary": {
       "name": "Manitou Springs",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11616
+      "ratingCount": 11617
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
