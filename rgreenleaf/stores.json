@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:42:10.591Z",
+  "generatedAt": "2026-12-11T07:36:39.534Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -593,7 +593,7 @@
       "state": "NM",
       "phone": "(505) 217-9103",
       "rating": 4.8,
-      "ratingCount": 206,
+      "ratingCount": 207,
       "lat": 32.7126,
       "lng": -103.136,
       "shopId": "hobbs",
@@ -666,7 +666,7 @@
       "state": "NM",
       "phone": "(505) 217-9103",
       "rating": 4.8,
-      "ratingCount": 206,
+      "ratingCount": 207,
       "lat": 32.7126,
       "lng": -103.136,
       "shopId": "hobbs",
@@ -739,7 +739,7 @@
       "state": "NM",
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 538,
+      "ratingCount": 539,
       "lat": 32.3199,
       "lng": -106.7637,
       "shopId": "las-cruces",
@@ -812,7 +812,7 @@
       "state": "NM",
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 538,
+      "ratingCount": 539,
       "lat": 32.3199,
       "lng": -106.7637,
       "shopId": "las-cruces",

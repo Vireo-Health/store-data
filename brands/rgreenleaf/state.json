@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:42:10.591Z",
+  "generatedAt": "2026-12-11T07:36:39.534Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "(505) 217-9103",
       "rating": 4.8,
-      "ratingCount": 206
+      "ratingCount": 207
     },
     "dispensary-las-cruces": {
       "name": "Las Cruces",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 538
+      "ratingCount": 539
     },
     "dispensary-las-vegas-nm": {
       "name": "Las Vegas",
