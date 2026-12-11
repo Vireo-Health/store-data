@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:08:39.949Z",
+  "generatedAt": "2026-12-11T07:37:05.143Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "(720) 389-9179",
       "rating": 4.9,
-      "ratingCount": 1164
+      "ratingCount": 1165
     },
     "lakeside-dispensary": {
       "name": "Lakeside",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "970-480-0685",
       "rating": 4.5,
-      "ratingCount": 1249
+      "ratingCount": 1251
     },
     "fort-collins-dispensary": {
       "name": "Fort Collins",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "(970) 797-2155",
       "rating": 4.6,
-      "ratingCount": 1016
+      "ratingCount": 1017
     },
     "garden-city-dispensary": {
       "name": "Garden City",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 783
+      "ratingCount": 784
     },
     "longmont-dispensary": {
       "name": "Longmont",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11617
+      "ratingCount": 11618
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
