@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:37:18.840Z",
+  "generatedAt": "2026-12-12T07:44:24.775Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5729
+      "ratingCount": 5730
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "720-458-6950",
       "rating": 4.4,
-      "ratingCount": 994
+      "ratingCount": 995
     },
     "northwest-denver-dispensary": {
       "name": "Pecos",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 614
+      "ratingCount": 619
     },
     "denver-byers-place-dispensary": {
       "name": "Denver Byers Place",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1163
+      "ratingCount": 1164
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -1159,7 +1159,7 @@
       "special": [],
       "phone": "720-573-4735",
       "rating": 4.8,
-      "ratingCount": 2068
+      "ratingCount": 2067
     },
     "log-lane-village-dispensary": {
       "name": "Log Lane",
@@ -1275,7 +1275,7 @@
       "special": [],
       "phone": "719-306-0042",
       "rating": 4.9,
-      "ratingCount": 2117
+      "ratingCount": 2116
     },
     "boulder-dispensary": {
       "name": "Boulder",
@@ -1449,7 +1449,7 @@
       "special": [],
       "phone": "970-225-5421",
       "rating": 4.5,
-      "ratingCount": 433
+      "ratingCount": 434
     },
     "fort-collins-smithfield-dispensary": {
       "name": "Fort Collins Smithfield",
@@ -1565,7 +1565,7 @@
       "special": [],
       "phone": "575-636-2480",
       "rating": 4.8,
-      "ratingCount": 741
+      "ratingCount": 740
     },
     "denver-colorado-blvd-dispensary": {
       "name": "Colorado Blvd",
