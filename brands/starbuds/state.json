@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:37:05.143Z",
+  "generatedAt": "2026-12-12T07:44:11.146Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7698
+      "ratingCount": 7699
     },
     "glendale-dispensary": {
       "name": "Glendale",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2850
+      "ratingCount": 2852
     },
     "highlands-dispensary": {
       "name": "Highlands",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 1997
+      "ratingCount": 1999
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "(720) 387-8952",
       "rating": 4.9,
-      "ratingCount": 3046
+      "ratingCount": 3045
     },
     "thornton-dispensary": {
       "name": "Thornton",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 784
+      "ratingCount": 785
     },
     "longmont-dispensary": {
       "name": "Longmont",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "(720) 389-6313",
       "rating": 4.9,
-      "ratingCount": 1721
+      "ratingCount": 1722
     },
     "niwot-dispensary": {
       "name": "Niwot",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "(719) 465-3699",
       "rating": 4.9,
-      "ratingCount": 969
+      "ratingCount": 970
     },
     "manitou-springs-dispensary": {
       "name": "Manitou Springs",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11618
+      "ratingCount": 11620
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
