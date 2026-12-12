@@ -1,4 +1,4 @@
-# Store hours sync — 2026-12-11T07:37:51.446Z
+# Store hours sync — 2026-12-12T07:45:02.602Z
 
 - checked: 9
 - applied: 0
