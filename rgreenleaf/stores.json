@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:36:39.534Z",
+  "generatedAt": "2026-12-12T07:43:38.362Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -1469,7 +1469,7 @@
       "state": "NM",
       "phone": "505-962-2161",
       "rating": 4.3,
-      "ratingCount": 199,
+      "ratingCount": 201,
       "lat": 35.6619,
       "lng": -105.9613,
       "shopId": "santa-fe",
@@ -1542,7 +1542,7 @@
       "state": "NM",
       "phone": "505-962-2161",
       "rating": 4.3,
-      "ratingCount": 199,
+      "ratingCount": 201,
       "lat": 35.6619,
       "lng": -105.9613,
       "shopId": "santa-fe",
@@ -1761,7 +1761,7 @@
       "state": "NM",
       "phone": "(505) 522-3613",
       "rating": 4.7,
-      "ratingCount": 357,
+      "ratingCount": 360,
       "lat": 35.0785,
       "lng": -106.6214,
       "shopId": "yale",
@@ -1834,7 +1834,7 @@
       "state": "NM",
       "phone": "(505) 522-3613",
       "rating": 4.7,
-      "ratingCount": 357,
+      "ratingCount": 360,
       "lat": 35.0785,
       "lng": -106.6214,
       "shopId": "yale",
