@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:44:24.775Z",
+  "generatedAt": "2026-12-13T05:58:12.745Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5730
+      "ratingCount": 5731
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "720-458-6950",
       "rating": 4.4,
-      "ratingCount": 995
+      "ratingCount": 996
     },
     "northwest-denver-dispensary": {
       "name": "Pecos",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4599
+      "ratingCount": 4600
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2633
+      "ratingCount": 2632
     },
     "aspen-dispensary": {
       "name": "Aspen",
@@ -1101,7 +1101,7 @@
       "special": [],
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2534
+      "ratingCount": 2533
     },
     "denver-central-park-dispensary": {
       "name": "Central Park",
@@ -1449,7 +1449,7 @@
       "special": [],
       "phone": "970-225-5421",
       "rating": 4.5,
-      "ratingCount": 434
+      "ratingCount": 435
     },
     "fort-collins-smithfield-dispensary": {
       "name": "Fort Collins Smithfield",
@@ -1507,7 +1507,7 @@
       "special": [],
       "phone": "970-225-5420",
       "rating": 4.1,
-      "ratingCount": 656
+      "ratingCount": 657
     },
     "sunland-park-dispensary": {
       "name": "Sunland Park",
