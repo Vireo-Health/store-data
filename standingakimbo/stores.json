@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:45:02.602Z",
+  "generatedAt": "2026-12-13T05:58:50.910Z",
   "stores": [
     {
       "slug": "denver",
@@ -447,7 +447,7 @@
       "state": "CO",
       "phone": "(970) 225-5420",
       "rating": 4.1,
-      "ratingCount": 656,
+      "ratingCount": 657,
       "lat": 40.578,
       "lng": -105.0031,
       "shopId": null,
