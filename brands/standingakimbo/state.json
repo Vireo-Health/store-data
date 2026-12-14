@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:58:50.910Z",
+  "generatedAt": "2026-12-14T05:41:30.176Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2657
+      "ratingCount": 2659
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "(970) 225-5420",
       "rating": 4.1,
-      "ratingCount": 657
+      "ratingCount": 659
     },
     "fort-collins": {
       "name": "Fort Collins",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 432
+      "ratingCount": 433
     }
   }
 }
