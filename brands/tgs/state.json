@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:59:21.120Z",
+  "generatedAt": "2026-12-14T05:41:50.615Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -288,7 +288,7 @@
       ],
       "special": [],
       "phone": "720-501-2370",
-      "rating": 4.8,
+      "rating": 4.7,
       "ratingCount": 4861
     },
     "potomac": {
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-501-2378",
       "rating": 4.8,
-      "ratingCount": 3946
+      "ratingCount": 3945
     },
     "wewatta-st": {
       "name": "Wewatta St.",
