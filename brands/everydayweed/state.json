@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:40:43.270Z",
+  "generatedAt": "2026-12-15T12:00:44.437Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-999-0401",
       "rating": 4.7,
-      "ratingCount": 1809
+      "ratingCount": 1812
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2614
+      "ratingCount": 2615
     },
     "denver-dispensary": {
       "name": "DU Denver",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2288
+      "ratingCount": 2290
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 433
+      "ratingCount": 436
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "720-505-5887",
       "rating": 4.7,
-      "ratingCount": 542
+      "ratingCount": 543
     },
     "denver-colfax-dispensary": {
       "name": "Denver Colfax",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 618
+      "ratingCount": 619
     },
     "denver-byers-place-dispensary": {
       "name": "Denver Byers Place",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "303-993-7548",
       "rating": 4.8,
-      "ratingCount": 1783
+      "ratingCount": 1784
     },
     "aurora-buckley-dispensary": {
       "name": "Aurora Buckley",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4600
+      "ratingCount": 4602
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -1101,7 +1101,7 @@
       "special": [],
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2533
+      "ratingCount": 2534
     },
     "denver-central-park-dispensary": {
       "name": "Central Park",
@@ -1333,7 +1333,7 @@
       "special": [],
       "phone": "720-446-5490",
       "rating": 4.7,
-      "ratingCount": 193
+      "ratingCount": 194
     },
     "breckenridge-dispensary": {
       "name": "Breckenridge",
