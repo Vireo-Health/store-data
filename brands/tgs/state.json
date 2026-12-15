@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:41:50.615Z",
+  "generatedAt": "2026-12-15T12:01:32.214Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "720-689-2347",
       "rating": 4.7,
-      "ratingCount": 3381
+      "ratingCount": 3382
     },
     "fort-collins": {
       "name": "Fort Collins",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "970-239-3117",
       "rating": 4.8,
-      "ratingCount": 4888
+      "ratingCount": 4889
     },
     "glenwood-springs": {
       "name": "Glenwood Springs",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5460
+      "ratingCount": 5459
     },
     "peoria": {
       "name": "Peoria",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-501-2378",
       "rating": 4.8,
-      "ratingCount": 3945
+      "ratingCount": 3944
     },
     "wewatta-st": {
       "name": "Wewatta St.",
