@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:41:30.176Z",
+  "generatedAt": "2026-12-15T12:01:12.517Z",
   "stores": [
     {
       "slug": "denver",
@@ -155,7 +155,7 @@
       "state": "CO",
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2659,
+      "ratingCount": 2658,
       "lat": 39.71166,
       "lng": -105.082,
       "shopId": "6368",
@@ -519,8 +519,8 @@
       "city": "Fort Collins",
       "state": "CO",
       "phone": "(970) 232-9034",
-      "rating": 4.6,
-      "ratingCount": 59,
+      "rating": 4.7,
+      "ratingCount": 58,
       "lat": 40.50689,
       "lng": -105.07682,
       "shopId": "5368",
@@ -593,7 +593,7 @@
       "state": "CO",
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 433,
+      "ratingCount": 436,
       "lat": 39.997363,
       "lng": -104.813406,
       "shopId": "6877",
