@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:40:08.458Z",
+  "generatedAt": "2026-12-15T12:00:02.881Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -598,13 +598,13 @@
       "lng": -103.136,
       "shopId": "hobbs",
       "timezone": "America/Denver",
-      "hours": "Mon-Sat 7am-11pm, Sun 7am-10pm",
-      "hoursDotted": "Mon–Sat 7am–11pm · Sun 7am–10pm",
+      "hours": "Mon-Sat 7am-11pm, Sun 7am-9pm",
+      "hoursDotted": "Mon–Sat 7am–11pm · Sun 7am–9pm",
       "week": [
         [
           {
             "open": 420,
-            "close": 1320,
+            "close": 1260,
             "closesNextDay": false
           }
         ],
@@ -671,13 +671,13 @@
       "lng": -103.136,
       "shopId": "hobbs",
       "timezone": "America/Denver",
-      "hours": "Mon-Sat 7am-11pm, Sun 7am-10pm",
-      "hoursDotted": "Mon–Sat 7am–11pm · Sun 7am–10pm",
+      "hours": "Mon-Sat 7am-11pm, Sun 7am-9pm",
+      "hoursDotted": "Mon–Sat 7am–11pm · Sun 7am–9pm",
       "week": [
         [
           {
             "open": 420,
-            "close": 1320,
+            "close": 1260,
             "closesNextDay": false
           }
         ],
@@ -1031,7 +1031,7 @@
       "state": "NM",
       "phone": "505-217-9086",
       "rating": 4.5,
-      "ratingCount": 1215,
+      "ratingCount": 1216,
       "lat": 35.107,
       "lng": -106.585,
       "shopId": "midtown",
@@ -1104,7 +1104,7 @@
       "state": "NM",
       "phone": "505-217-9086",
       "rating": 4.5,
-      "ratingCount": 1215,
+      "ratingCount": 1216,
       "lat": 35.107,
       "lng": -106.585,
       "shopId": "midtown",
