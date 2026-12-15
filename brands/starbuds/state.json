@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:40:31.848Z",
+  "generatedAt": "2026-12-15T12:00:32.421Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-400-1451",
       "rating": 4.5,
-      "ratingCount": 1132
+      "ratingCount": 1133
     },
     "aurora-dispensary": {
       "name": "Aurora Southeast",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2659
+      "ratingCount": 2658
     },
     "north-denver-dispensary": {
       "name": "North Denver",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11629
+      "ratingCount": 11631
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
