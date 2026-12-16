@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:24:52.577Z",
+  "generatedAt": "2026-12-16T22:39:54.091Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "970-239-3117",
       "rating": 4.8,
-      "ratingCount": 4888
+      "ratingCount": 4889
     },
     "glenwood-springs": {
       "name": "Glenwood Springs",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5459
+      "ratingCount": 5460
     },
     "peoria": {
       "name": "Peoria",
