@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:01:12.517Z",
+  "generatedAt": "2026-12-16T07:24:27.628Z",
   "stores": [
     {
       "slug": "denver",
@@ -9,7 +9,7 @@
       "state": "CO",
       "phone": "303-997-4526",
       "rating": 4.3,
-      "ratingCount": 1216,
+      "ratingCount": 1218,
       "lat": 39.769447,
       "lng": -104.9996229,
       "shopId": "5531",
@@ -155,60 +155,60 @@
       "state": "CO",
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2658,
+      "ratingCount": 2657,
       "lat": 39.71166,
       "lng": -105.082,
       "shopId": "6368",
       "timezone": "America/Denver",
-      "hours": "Daily 8am-9pm",
-      "hoursDotted": "Daily 8am–9pm",
+      "hours": "Daily 8am-9:05pm",
+      "hoursDotted": "Daily 8am–9:05pm",
       "week": [
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ]
@@ -301,7 +301,7 @@
       "state": "CO",
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3778,
+      "ratingCount": 3780,
       "lat": 40.39387019999999,
       "lng": -104.6918357,
       "shopId": "6971",
@@ -374,7 +374,7 @@
       "state": "CO",
       "phone": "(303) 484-8853",
       "rating": 4.9,
-      "ratingCount": 2445,
+      "ratingCount": 2446,
       "lat": 39.6494539,
       "lng": -105.0807339,
       "shopId": "6973",
