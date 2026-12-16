@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:00:44.437Z",
+  "generatedAt": "2026-12-16T07:23:42.039Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-999-0401",
       "rating": 4.7,
-      "ratingCount": 1812
+      "ratingCount": 1813
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2615
+      "ratingCount": 2616
     },
     "denver-dispensary": {
       "name": "DU Denver",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2290
+      "ratingCount": 2298
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5731
+      "ratingCount": 5730
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "720-505-5887",
       "rating": 4.7,
-      "ratingCount": 543
+      "ratingCount": 544
     },
     "denver-colfax-dispensary": {
       "name": "Denver Colfax",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 619
+      "ratingCount": 620
     },
     "denver-byers-place-dispensary": {
       "name": "Denver Byers Place",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1164
+      "ratingCount": 1169
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "303-993-7548",
       "rating": 4.8,
-      "ratingCount": 1784
+      "ratingCount": 1785
     },
     "aurora-buckley-dispensary": {
       "name": "Aurora Buckley",
@@ -819,49 +819,49 @@
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ]
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4602
+      "ratingCount": 4603
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2631
+      "ratingCount": 2632
     },
     "aspen-dispensary": {
       "name": "Aspen",
@@ -985,7 +985,7 @@
       "special": [],
       "phone": "970-429-4365",
       "rating": 4.4,
-      "ratingCount": 231
+      "ratingCount": 234
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -1043,7 +1043,7 @@
       "special": [],
       "phone": "303-484-8853",
       "rating": 4.9,
-      "ratingCount": 2445
+      "ratingCount": 2446
     },
     "cortez-dispensary": {
       "name": "Cortez",
@@ -1101,7 +1101,7 @@
       "special": [],
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2534
+      "ratingCount": 2535
     },
     "denver-central-park-dispensary": {
       "name": "Central Park",
@@ -1739,7 +1739,7 @@
       "special": [],
       "phone": "303-499-2898",
       "rating": 4.9,
-      "ratingCount": 545
+      "ratingCount": 546
     }
   }
 }

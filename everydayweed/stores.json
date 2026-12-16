@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:00:44.437Z",
+  "generatedAt": "2026-12-16T07:23:42.039Z",
   "stores": [
     {
       "slug": "dispensary-commerce-city",
@@ -9,7 +9,7 @@
       "state": "CO",
       "phone": "303-999-0401",
       "rating": 4.7,
-      "ratingCount": 1812,
+      "ratingCount": 1813,
       "lat": 39.8029,
       "lng": -104.9313,
       "shopId": "1758",
@@ -82,7 +82,7 @@
       "state": "CO",
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2615,
+      "ratingCount": 2616,
       "lat": 39.7471,
       "lng": -104.8702,
       "shopId": "1764",
@@ -155,7 +155,7 @@
       "state": "CO",
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2290,
+      "ratingCount": 2298,
       "lat": 39.6784,
       "lng": -104.9682,
       "shopId": "1760",
@@ -301,7 +301,7 @@
       "state": "CO",
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5731,
+      "ratingCount": 5730,
       "lat": 39.8602127,
       "lng": -105.024465,
       "shopId": "4499",
@@ -520,7 +520,7 @@
       "state": "CO",
       "phone": "720-505-5887",
       "rating": 4.7,
-      "ratingCount": 543,
+      "ratingCount": 544,
       "lat": 39.7361641,
       "lng": -104.9830365,
       "shopId": "436",
@@ -593,7 +593,7 @@
       "state": "CO",
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 619,
+      "ratingCount": 620,
       "lat": 39.7402,
       "lng": -104.9272,
       "shopId": "459",
@@ -812,7 +812,7 @@
       "state": "CO",
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1164,
+      "ratingCount": 1169,
       "lat": 39.7731,
       "lng": -105.0534,
       "shopId": "412",
@@ -958,7 +958,7 @@
       "state": "CO",
       "phone": "303-993-7548",
       "rating": 4.8,
-      "ratingCount": 1784,
+      "ratingCount": 1785,
       "lat": 39.7389778,
       "lng": -104.8473846,
       "shopId": "6966",
@@ -1031,60 +1031,60 @@
       "state": "CO",
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4602,
+      "ratingCount": 4603,
       "lat": 39.7406829,
       "lng": -104.7642405,
       "shopId": "6958",
       "timezone": "America/Denver",
-      "hours": "Daily 8am-11pm",
-      "hoursDotted": "Daily 8am–11pm",
+      "hours": "Daily 8am-11:45pm",
+      "hoursDotted": "Daily 8am–11:45pm",
       "week": [
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1380,
+            "close": 1425,
             "closesNextDay": false
           }
         ]
@@ -1104,7 +1104,7 @@
       "state": "CO",
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2631,
+      "ratingCount": 2632,
       "lat": 39.7613559,
       "lng": -104.9820442,
       "shopId": "6963",
@@ -1177,7 +1177,7 @@
       "state": "CO",
       "phone": "970-429-4365",
       "rating": 4.4,
-      "ratingCount": 231,
+      "ratingCount": 234,
       "lat": 39.1888,
       "lng": -106.8195,
       "shopId": "434",
@@ -1250,7 +1250,7 @@
       "state": "CO",
       "phone": "303-484-8853",
       "rating": 4.9,
-      "ratingCount": 2445,
+      "ratingCount": 2446,
       "lat": 39.6494539,
       "lng": -105.0807339,
       "shopId": "6957",
@@ -1323,7 +1323,7 @@
       "state": "CO",
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2534,
+      "ratingCount": 2535,
       "lat": 37.3486219,
       "lng": -108.5624767,
       "shopId": "6961",
@@ -2126,7 +2126,7 @@
       "state": "CO",
       "phone": "303-499-2898",
       "rating": 4.9,
-      "ratingCount": 545,
+      "ratingCount": 546,
       "lat": 39.9854831,
       "lng": -105.2293785,
       "shopId": "3596",
