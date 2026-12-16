@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:23:42.039Z",
+  "generatedAt": "2026-12-16T22:38:48.555Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2298
+      "ratingCount": 2299
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "303-429-9196",
       "rating": 4.9,
-      "ratingCount": 3758
+      "ratingCount": 3760
     },
     "capitol-hill-dispensary": {
       "name": "Denver Capitol Hill",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 620
+      "ratingCount": 623
     },
     "denver-byers-place-dispensary": {
       "name": "Denver Byers Place",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4603
+      "ratingCount": 4604
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2632
+      "ratingCount": 2633
     },
     "aspen-dispensary": {
       "name": "Aspen",
@@ -985,7 +985,7 @@
       "special": [],
       "phone": "970-429-4365",
       "rating": 4.4,
-      "ratingCount": 234
+      "ratingCount": 236
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -1043,7 +1043,7 @@
       "special": [],
       "phone": "303-484-8853",
       "rating": 4.9,
-      "ratingCount": 2446
+      "ratingCount": 2447
     },
     "cortez-dispensary": {
       "name": "Cortez",
@@ -1217,7 +1217,7 @@
       "special": [],
       "phone": "970-867-7867",
       "rating": 4.7,
-      "ratingCount": 717
+      "ratingCount": 718
     },
     "pueblo-north-dispensary": {
       "name": "North Pueblo",
@@ -1275,7 +1275,7 @@
       "special": [],
       "phone": "719-306-0042",
       "rating": 4.9,
-      "ratingCount": 2116
+      "ratingCount": 2117
     },
     "boulder-dispensary": {
       "name": "Boulder",
@@ -1507,7 +1507,7 @@
       "special": [],
       "phone": "970-225-5420",
       "rating": 4.1,
-      "ratingCount": 659
+      "ratingCount": 660
     },
     "sunland-park-dispensary": {
       "name": "Sunland Park",

@@ -1,13 +1,10 @@
-# Store hours sync — 2026-12-16T07:23:42.039Z
+# Store hours sync — 2026-12-16T22:38:48.555Z
 
 - checked: 30
-- applied: 1
+- applied: 0
 - held for review: 0
 - errors: 0
 - special days: 0
-
-## Applied
-- Aurora Buckley: Daily 8am-11pm  ->  Daily 8am-11:45pm  [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
 
 ## Listing audit
 Nothing was published from these — fix the listing in Google Business Profile.
