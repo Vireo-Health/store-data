@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:00:32.421Z",
+  "generatedAt": "2026-12-16T07:23:27.245Z",
   "stores": [
     {
       "slug": "south-aurora-quincy-ave",
@@ -82,7 +82,7 @@
       "state": "CO",
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7700,
+      "ratingCount": 7701,
       "lat": 39.59504,
       "lng": -104.79133,
       "shopId": "506",
@@ -155,7 +155,7 @@
       "state": "CO",
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2856,
+      "ratingCount": 2858,
       "lat": 39.70778,
       "lng": -104.94019,
       "shopId": "1767",
@@ -301,7 +301,7 @@
       "state": "CO",
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 1999,
+      "ratingCount": 2000,
       "lat": 39.77658,
       "lng": -105.04804,
       "shopId": "1765",
@@ -374,7 +374,7 @@
       "state": "CO",
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 1999,
+      "ratingCount": 2000,
       "lat": 39.77658,
       "lng": -105.04804,
       "shopId": "1765",
@@ -447,60 +447,60 @@
       "state": "CO",
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2658,
+      "ratingCount": 2657,
       "lat": 39.71166,
       "lng": -105.082,
       "shopId": "5590",
       "timezone": "America/Denver",
-      "hours": "Daily 8am-9pm",
-      "hoursDotted": "Daily 8am–9pm",
+      "hours": "Daily 8am-9:05pm",
+      "hoursDotted": "Daily 8am–9:05pm",
       "week": [
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ]
@@ -520,60 +520,60 @@
       "state": "CO",
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2658,
+      "ratingCount": 2657,
       "lat": 39.71166,
       "lng": -105.082,
       "shopId": "5590",
       "timezone": "America/Denver",
-      "hours": "Daily 8am-9pm",
-      "hoursDotted": "Daily 8am–9pm",
+      "hours": "Daily 8am-9:05pm",
+      "hoursDotted": "Daily 8am–9:05pm",
       "week": [
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ],
         [
           {
             "open": 480,
-            "close": 1260,
+            "close": 1265,
             "closesNextDay": false
           }
         ]
@@ -593,7 +593,7 @@
       "state": "CO",
       "phone": "(720) 387-8952",
       "rating": 4.9,
-      "ratingCount": 3048,
+      "ratingCount": 3049,
       "lat": 39.78171,
       "lng": -104.96656,
       "shopId": "455",
@@ -666,7 +666,7 @@
       "state": "CO",
       "phone": "970-480-0685",
       "rating": 4.5,
-      "ratingCount": 1252,
+      "ratingCount": 1253,
       "lat": 39.92844,
       "lng": -104.92636,
       "shopId": "413",
@@ -739,7 +739,7 @@
       "state": "CO",
       "phone": "(970) 797-2155",
       "rating": 4.6,
-      "ratingCount": 1017,
+      "ratingCount": 1018,
       "lat": 40.50689,
       "lng": -105.07682,
       "shopId": "5367",
@@ -1177,7 +1177,7 @@
       "state": "CO",
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11631,
+      "ratingCount": 11632,
       "lat": 38.85694,
       "lng": -104.89006,
       "shopId": "601",
@@ -1250,7 +1250,7 @@
       "state": "CO",
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11631,
+      "ratingCount": 11632,
       "lat": 38.85694,
       "lng": -104.89006,
       "shopId": "601",
