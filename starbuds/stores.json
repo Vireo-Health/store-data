@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:23:27.245Z",
+  "generatedAt": "2026-12-16T22:38:28.157Z",
   "stores": [
     {
       "slug": "south-aurora-quincy-ave",
@@ -82,7 +82,7 @@
       "state": "CO",
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7701,
+      "ratingCount": 7702,
       "lat": 39.59504,
       "lng": -104.79133,
       "shopId": "506",
@@ -447,7 +447,7 @@
       "state": "CO",
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2657,
+      "ratingCount": 2658,
       "lat": 39.71166,
       "lng": -105.082,
       "shopId": "5590",
@@ -520,7 +520,7 @@
       "state": "CO",
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2657,
+      "ratingCount": 2658,
       "lat": 39.71166,
       "lng": -105.082,
       "shopId": "5590",

@@ -1,11 +1,8 @@
-# Store hours sync — 2026-12-16T07:23:27.245Z
+# Store hours sync — 2026-12-16T22:38:28.157Z
 
 - checked: 16
-- applied: 1
+- applied: 0
 - held for review: 0
 - errors: 0
 - special days: 0
-
-## Applied
-- Lakewood: Daily 8am-9pm  ->  Daily 8am-9:05pm  [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
 
