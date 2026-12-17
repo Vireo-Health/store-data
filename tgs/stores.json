@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:39:54.091Z",
+  "generatedAt": "2026-12-17T19:46:20.946Z",
   "stores": [
     {
       "slug": "edgewater",
@@ -228,7 +228,7 @@
       "state": "CO",
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5460,
+      "ratingCount": 5466,
       "lat": 39.90229,
       "lng": -104.98044,
       "shopId": "7394",
@@ -593,7 +593,7 @@
       "state": "CO",
       "phone": "720-501-2378",
       "rating": 4.8,
-      "ratingCount": 3944,
+      "ratingCount": 3945,
       "lat": 39.81787,
       "lng": -105.02562,
       "shopId": "7399",
@@ -666,7 +666,7 @@
       "state": "CO",
       "phone": "720-612-7835",
       "rating": 4.9,
-      "ratingCount": 3617,
+      "ratingCount": 3618,
       "lat": 39.75674,
       "lng": -104.99798,
       "shopId": "7396",

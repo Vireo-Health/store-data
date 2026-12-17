@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:39:54.091Z",
+  "generatedAt": "2026-12-17T19:46:20.946Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5460
+      "ratingCount": 5466
     },
     "peoria": {
       "name": "Peoria",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-501-2378",
       "rating": 4.8,
-      "ratingCount": 3944
+      "ratingCount": 3945
     },
     "wewatta-st": {
       "name": "Wewatta St.",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "720-612-7835",
       "rating": 4.9,
-      "ratingCount": 3617
+      "ratingCount": 3618
     }
   }
 }
