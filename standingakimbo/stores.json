@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:39:28.866Z",
+  "generatedAt": "2026-12-17T19:45:54.599Z",
   "stores": [
     {
       "slug": "denver",
@@ -82,7 +82,7 @@
       "state": "CO",
       "phone": "719-465-3699",
       "rating": 4.9,
-      "ratingCount": 970,
+      "ratingCount": 971,
       "lat": 38.83405,
       "lng": -104.81498,
       "shopId": "5532",
@@ -301,7 +301,7 @@
       "state": "CO",
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3780,
+      "ratingCount": 3783,
       "lat": 40.39387019999999,
       "lng": -104.6918357,
       "shopId": "6971",

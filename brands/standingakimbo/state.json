@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:39:28.866Z",
+  "generatedAt": "2026-12-17T19:45:54.599Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "719-465-3699",
       "rating": 4.9,
-      "ratingCount": 970
+      "ratingCount": 971
     },
     "lakewood": {
       "name": "Lakewood",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3780
+      "ratingCount": 3783
     },
     "belmar-medical-dispensary": {
       "name": "Lakewood - 3600 S Wadsworth",
