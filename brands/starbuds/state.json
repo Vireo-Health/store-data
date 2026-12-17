@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:38:28.157Z",
+  "generatedAt": "2026-12-17T19:45:03.310Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7702
+      "ratingCount": 7703
     },
     "glendale-dispensary": {
       "name": "Glendale",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "(720) 387-8952",
       "rating": 4.9,
-      "ratingCount": 3049
+      "ratingCount": 3050
     },
     "thornton-dispensary": {
       "name": "Thornton",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "(719) 465-3699",
       "rating": 4.9,
-      "ratingCount": 970
+      "ratingCount": 971
     },
     "manitou-springs-dispensary": {
       "name": "Manitou Springs",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11632
+      "ratingCount": 11633
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "(719) 547-1009",
       "rating": 4.9,
-      "ratingCount": 1829
+      "ratingCount": 1833
     }
   }
 }
