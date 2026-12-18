@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:45:03.310Z",
+  "generatedAt": "2026-12-18T19:46:13.550Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -54,7 +54,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "303-400-1451",
       "rating": 4.5,
       "ratingCount": 1133
@@ -112,7 +123,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(303) 699-1222",
       "rating": 4.8,
       "ratingCount": 7703
@@ -170,10 +192,21 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2858
+      "ratingCount": 2863
     },
     "highlands-dispensary": {
       "name": "Highlands",
@@ -228,7 +261,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(720) 389-9179",
       "rating": 4.9,
       "ratingCount": 1165
@@ -286,7 +330,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(720) 535-6893",
       "rating": 4.9,
       "ratingCount": 2000
@@ -344,10 +399,21 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2658
+      "ratingCount": 2659
     },
     "north-denver-dispensary": {
       "name": "North Denver",
@@ -402,7 +468,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(720) 387-8952",
       "rating": 4.9,
       "ratingCount": 3050
@@ -460,7 +537,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "970-480-0685",
       "rating": 4.5,
       "ratingCount": 1253
@@ -518,7 +606,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(970) 797-2155",
       "rating": 4.6,
       "ratingCount": 1018
@@ -576,7 +675,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(970) 515-5839",
       "rating": 4.7,
       "ratingCount": 785
@@ -634,10 +744,21 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(303) 651-0709",
       "rating": 4.8,
-      "ratingCount": 1311
+      "ratingCount": 1310
     },
     "louisville-dispensary": {
       "name": "Louisville",
@@ -692,7 +813,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(720) 389-6313",
       "rating": 4.9,
       "ratingCount": 1723
@@ -750,7 +882,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(720) 340-4548",
       "rating": 4.9,
       "ratingCount": 501
@@ -866,10 +1009,21 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11633
+      "ratingCount": 11634
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
@@ -924,10 +1078,21 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(719) 547-1009",
       "rating": 4.9,
-      "ratingCount": 1833
+      "ratingCount": 1835
     }
   }
 }

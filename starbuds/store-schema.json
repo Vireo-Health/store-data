@@ -32,6 +32,15 @@
         "opens": "08:00",
         "closes": "23:45"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
+      }
     ]
   },
   "aurora-dispensary": {
@@ -66,6 +75,15 @@
         ],
         "opens": "08:00",
         "closes": "23:45"
+      }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
       }
     ]
   },
@@ -102,6 +120,15 @@
         "opens": "08:00",
         "closes": "23:45"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
+      }
     ]
   },
   "highlands-dispensary": {
@@ -136,6 +163,15 @@
         ],
         "opens": "08:00",
         "closes": "21:45"
+      }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
       }
     ]
   },
@@ -172,6 +208,15 @@
         "opens": "08:00",
         "closes": "23:45"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
+      }
     ]
   },
   "lakewood-dispensary": {
@@ -206,6 +251,15 @@
         ],
         "opens": "08:00",
         "closes": "21:05"
+      }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
       }
     ]
   },
@@ -242,6 +296,15 @@
         "opens": "08:00",
         "closes": "21:45"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
+      }
     ]
   },
   "thornton-dispensary": {
@@ -276,6 +339,15 @@
         ],
         "opens": "08:00",
         "closes": "23:45"
+      }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
       }
     ]
   },
@@ -312,6 +384,15 @@
         "opens": "08:00",
         "closes": "23:45"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
+      }
     ]
   },
   "garden-city-dispensary": {
@@ -346,6 +427,15 @@
         ],
         "opens": "08:00",
         "closes": "23:45"
+      }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
       }
     ]
   },
@@ -382,6 +472,15 @@
         "opens": "08:00",
         "closes": "21:45"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
+      }
     ]
   },
   "louisville-dispensary": {
@@ -417,6 +516,15 @@
         "opens": "08:00",
         "closes": "21:45"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
+      }
     ]
   },
   "niwot-dispensary": {
@@ -451,6 +559,15 @@
         ],
         "opens": "09:00",
         "closes": "20:45"
+      }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
       }
     ]
   },
@@ -522,6 +639,15 @@
         "opens": "08:00",
         "closes": "23:45"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
+      }
     ]
   },
   "pueblo-west-dispensary": {
@@ -556,6 +682,15 @@
         ],
         "opens": "09:00",
         "closes": "23:00"
+      }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24",
+        "opens": "08:00",
+        "closes": "20:00"
       }
     ]
   }
