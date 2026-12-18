@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:44:38.657Z",
+  "generatedAt": "2026-12-18T19:45:43.923Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -67,7 +67,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 11,
       "type": "rec",
@@ -140,7 +151,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 12,
       "type": "med",
@@ -155,7 +177,7 @@
       "state": "NM",
       "phone": "(575) 305-9223",
       "rating": 4.9,
-      "ratingCount": 455,
+      "ratingCount": 456,
       "lat": 34.4048,
       "lng": -103.2052,
       "shopId": "clovis",
@@ -213,7 +235,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 13,
       "type": "rec",
@@ -228,7 +261,7 @@
       "state": "NM",
       "phone": "(575) 305-9223",
       "rating": 4.9,
-      "ratingCount": 455,
+      "ratingCount": 456,
       "lat": 34.4048,
       "lng": -103.2052,
       "shopId": "clovis",
@@ -286,7 +319,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 14,
       "type": "med",
@@ -301,7 +345,7 @@
       "state": "NM",
       "phone": "505-899-0511",
       "rating": 4.6,
-      "ratingCount": 637,
+      "ratingCount": 641,
       "lat": 35.1989,
       "lng": -106.6267,
       "shopId": "cottonwood",
@@ -359,7 +403,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 1,
       "type": "rec",
@@ -374,7 +429,7 @@
       "state": "NM",
       "phone": "505-899-0511",
       "rating": 4.6,
-      "ratingCount": 637,
+      "ratingCount": 641,
       "lat": 35.1989,
       "lng": -106.6267,
       "shopId": "cottonwood",
@@ -432,7 +487,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 2,
       "type": "med",
@@ -593,7 +659,7 @@
       "state": "NM",
       "phone": "(505) 217-9103",
       "rating": 4.7,
-      "ratingCount": 208,
+      "ratingCount": 209,
       "lat": 32.7126,
       "lng": -103.136,
       "shopId": "hobbs",
@@ -651,7 +717,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 17,
       "type": "rec",
@@ -666,7 +743,7 @@
       "state": "NM",
       "phone": "(505) 217-9103",
       "rating": 4.7,
-      "ratingCount": 208,
+      "ratingCount": 209,
       "lat": 32.7126,
       "lng": -103.136,
       "shopId": "hobbs",
@@ -724,7 +801,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 18,
       "type": "med",
@@ -797,7 +885,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 19,
       "type": "rec",
@@ -870,7 +969,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 20,
       "type": "med",
@@ -943,7 +1053,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 21,
       "type": "rec",
@@ -1016,7 +1137,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 22,
       "type": "med",
@@ -1031,7 +1163,7 @@
       "state": "NM",
       "phone": "505-217-9086",
       "rating": 4.5,
-      "ratingCount": 1216,
+      "ratingCount": 1217,
       "lat": 35.107,
       "lng": -106.585,
       "shopId": "midtown",
@@ -1089,7 +1221,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 3,
       "type": "rec",
@@ -1104,7 +1247,7 @@
       "state": "NM",
       "phone": "505-217-9086",
       "rating": 4.5,
-      "ratingCount": 1216,
+      "ratingCount": 1217,
       "lat": 35.107,
       "lng": -106.585,
       "shopId": "midtown",
@@ -1162,7 +1305,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 4,
       "type": "med",
@@ -1235,7 +1389,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 5,
       "type": "rec",
@@ -1308,7 +1473,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 6,
       "type": "med",
@@ -1381,7 +1557,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 23,
       "type": "rec",
@@ -1454,7 +1641,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 24,
       "type": "med",
@@ -1527,7 +1725,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 25,
       "type": "rec",
@@ -1600,7 +1809,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 26,
       "type": "med",
@@ -1673,7 +1893,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 7,
       "type": "rec",
@@ -1746,7 +1977,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 8,
       "type": "med",
@@ -1819,7 +2061,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 9,
       "type": "rec",
@@ -1892,7 +2145,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 10,
       "type": "med",
