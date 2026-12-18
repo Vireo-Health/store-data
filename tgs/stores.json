@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:46:20.946Z",
+  "generatedAt": "2026-12-18T19:48:58.989Z",
   "stores": [
     {
       "slug": "edgewater",
@@ -67,7 +67,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -82,7 +93,7 @@
       "state": "CO",
       "phone": "970-239-3117",
       "rating": 4.8,
-      "ratingCount": 4889,
+      "ratingCount": 4890,
       "lat": 40.59819,
       "lng": -105.07626,
       "shopId": "7397",
@@ -140,7 +151,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -213,7 +235,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -228,7 +261,7 @@
       "state": "CO",
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5466,
+      "ratingCount": 5469,
       "lat": 39.90229,
       "lng": -104.98044,
       "shopId": "7394",
@@ -286,7 +319,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -359,7 +403,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -374,7 +429,7 @@
       "state": "CO",
       "phone": "720-501-2371",
       "rating": 4.8,
-      "ratingCount": 2597,
+      "ratingCount": 2598,
       "lat": 39.71013,
       "lng": -104.82784,
       "shopId": "7400",
@@ -432,7 +487,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -505,7 +571,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -520,7 +597,7 @@
       "state": "CO",
       "phone": "720-689-2349",
       "rating": 4.8,
-      "ratingCount": 1583,
+      "ratingCount": 1585,
       "lat": 39.65645,
       "lng": -105.0248,
       "shopId": "7392",
@@ -578,7 +655,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -651,7 +739,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -724,7 +823,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
