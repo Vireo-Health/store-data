@@ -1,8 +1,19 @@
-# Store hours sync — 2026-12-17T19:44:50.547Z
+# Store hours sync — 2026-12-18T19:45:55.893Z
 
 - checked: 8
 - applied: 0
 - held for review: 0
 - errors: 0
-- special days: 0
+- special days: 8
+
+## Special hours
+Published without the review hold — Google already shows these to customers. A wrong one is fixed in Google Business Profile.
+- **berthoud-dispensary** — Thu 12/24 8am–8pm (normally 8am–12am)
+- **broomfield-dispensary** — Thu 12/24 8am–8pm (normally 8am–10pm)
+- **denver-tech-center-dispensary** — Thu 12/24 8am–8pm (normally 8am–12am)
+- **federal-heights-dispensary** — Thu 12/24 8am–8pm (normally 8am–12am)
+- **fort-collins-dispensary** — Thu 12/24 8am–8pm (normally 8am–12am)
+- **garden-city-dispensary** — Thu 12/24 8am–8pm (normally 8am–12am)
+- **denver-dia-dispensary** — Thu 12/24 8am–8pm (normally 8am–12am)
+- **uptown-denver-dispensary** — Thu 12/24 8am–8pm (normally 8am–12am)
 
