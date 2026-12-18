@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:45:54.599Z",
+  "generatedAt": "2026-12-18T19:47:40.272Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -54,7 +54,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "303-997-4526",
       "rating": 4.3,
       "ratingCount": 1219
@@ -170,10 +181,21 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2658
+      "ratingCount": 2659
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -228,7 +250,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(970) 515-5839",
       "rating": 4.7,
       "ratingCount": 785
@@ -286,10 +319,21 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3783
+      "ratingCount": 3791
     },
     "belmar-medical-dispensary": {
       "name": "Lakewood - 3600 S Wadsworth",
@@ -347,7 +391,7 @@
       "special": [],
       "phone": "(303) 484-8853",
       "rating": 4.9,
-      "ratingCount": 2447
+      "ratingCount": 2448
     },
     "fort-collins-smithfield-medical-dispensary": {
       "name": "Ft Collins - Smithfield",
@@ -402,7 +446,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(970) 225-5420",
       "rating": 4.1,
       "ratingCount": 660
@@ -460,7 +515,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(970) 232-9034",
       "rating": 4.7,
       "ratingCount": 58
@@ -518,10 +584,21 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 436
+      "ratingCount": 438
     }
   }
 }
