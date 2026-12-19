@@ -54,6 +54,13 @@
         "validThrough": "2026-12-24",
         "opens": "08:00",
         "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-25",
+        "validThrough": "2026-12-25",
+        "opens": "09:00",
+        "closes": "20:00"
       }
     ]
   },
@@ -98,6 +105,13 @@
         "validThrough": "2026-12-24",
         "opens": "08:00",
         "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-25",
+        "validThrough": "2026-12-25",
+        "opens": "09:00",
+        "closes": "20:00"
       }
     ]
   },
@@ -141,6 +155,13 @@
         "validFrom": "2026-12-24",
         "validThrough": "2026-12-24",
         "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-25",
+        "validThrough": "2026-12-25",
+        "opens": "09:00",
         "closes": "20:00"
       }
     ]
