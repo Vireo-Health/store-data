@@ -32,6 +32,15 @@
         "opens": "11:00",
         "closes": "20:00"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-25",
+        "validThrough": "2026-12-25",
+        "opens": "11:00",
+        "closes": "14:00"
+      }
     ]
   }
 }
