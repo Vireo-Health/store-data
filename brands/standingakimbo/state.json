@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:47:40.272Z",
+  "generatedAt": "2026-12-19T19:08:37.506Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -60,6 +60,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -126,7 +136,7 @@
       "special": [],
       "phone": "719-465-3699",
       "rating": 4.9,
-      "ratingCount": 971
+      "ratingCount": 972
     },
     "lakewood": {
       "name": "Lakewood",
@@ -191,11 +201,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2659
+      "ratingCount": 2660
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -260,11 +280,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 785
+      "ratingCount": 786
     },
     "garden-city-medical-dispensary": {
       "name": "Garden City - 2647 8th Ave",
@@ -325,6 +355,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -456,6 +496,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "(970) 225-5420",
@@ -521,6 +571,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -594,11 +654,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 438
+      "ratingCount": 440
     }
   }
 }
