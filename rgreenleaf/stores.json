@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:45:43.923Z",
+  "generatedAt": "2026-12-19T19:06:50.790Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -74,6 +74,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -161,6 +171,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -242,6 +262,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -329,6 +359,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -410,6 +450,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -497,6 +547,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -571,7 +631,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 15,
       "type": "rec",
@@ -644,7 +715,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": 16,
       "type": "med",
@@ -724,6 +806,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -811,6 +903,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -892,6 +994,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -979,6 +1091,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1060,6 +1182,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -1147,6 +1279,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1228,6 +1370,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -1315,6 +1467,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1331,7 +1493,7 @@
       "state": "NM",
       "phone": "(505) 217-9101",
       "rating": 4.5,
-      "ratingCount": 486,
+      "ratingCount": 488,
       "lat": 35.1281,
       "lng": -106.5194,
       "shopId": "northeast-heights",
@@ -1399,6 +1561,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1415,7 +1587,7 @@
       "state": "NM",
       "phone": "(505) 217-9101",
       "rating": 4.5,
-      "ratingCount": 486,
+      "ratingCount": 488,
       "lat": 35.1281,
       "lng": -106.5194,
       "shopId": "northeast-heights",
@@ -1480,6 +1652,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -1567,6 +1749,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1648,6 +1840,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -1735,6 +1937,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1816,6 +2028,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -1903,6 +2125,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1984,6 +2216,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -2071,6 +2313,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -2152,6 +2404,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]

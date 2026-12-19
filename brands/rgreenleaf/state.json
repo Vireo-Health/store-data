@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:45:43.923Z",
+  "generatedAt": "2026-12-19T19:06:50.790Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -61,6 +61,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -133,6 +143,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "(575) 305-9223",
@@ -202,6 +222,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "505-899-0511",
@@ -261,7 +291,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(505) 287-5383",
       "rating": 4.7,
       "ratingCount": 513
@@ -326,6 +367,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -398,6 +449,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "(575) 366-9072",
@@ -464,6 +525,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -536,6 +607,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "505-217-9086",
@@ -605,11 +686,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "(505) 217-9101",
       "rating": 4.5,
-      "ratingCount": 486
+      "ratingCount": 488
     },
     "dispensary-roswell": {
       "name": "Roswell",
@@ -671,6 +762,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -743,6 +844,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "505-962-2161",
@@ -812,6 +923,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "(505) 200-9060",
@@ -878,6 +999,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
