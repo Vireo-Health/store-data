@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:48:58.989Z",
+  "generatedAt": "2026-12-19T19:09:29.936Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -60,6 +60,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -133,11 +143,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "970-239-3117",
       "rating": 4.8,
-      "ratingCount": 4890
+      "ratingCount": 4893
     },
     "glenwood-springs": {
       "name": "Glenwood Springs",
@@ -202,11 +222,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "970-760-0287",
       "rating": 4.9,
-      "ratingCount": 1065
+      "ratingCount": 1064
     },
     "malley": {
       "name": "Malley",
@@ -271,11 +301,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5469
+      "ratingCount": 5470
     },
     "peoria": {
       "name": "Peoria",
@@ -336,6 +376,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -409,6 +459,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-501-2371",
@@ -478,11 +538,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-501-2393",
       "rating": 4.7,
-      "ratingCount": 1419
+      "ratingCount": 1420
     },
     "sheridan": {
       "name": "Sheridan",
@@ -547,11 +617,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-689-2349",
       "rating": 4.8,
-      "ratingCount": 1585
+      "ratingCount": 1586
     },
     "westminster": {
       "name": "Westminster",
@@ -612,6 +692,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -681,6 +771,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
