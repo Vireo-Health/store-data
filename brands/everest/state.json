@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:47:06.163Z",
+  "generatedAt": "2026-12-19T19:08:20.023Z",
   "stores": {
     "los-lunas": {
       "name": "Los Lunas",
@@ -61,6 +61,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -133,6 +143,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "(575) 446-1438",
@@ -199,6 +219,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -271,6 +301,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "(505) 872-6150",
@@ -330,7 +370,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "(505) 836-8620",
       "rating": 4.8,
       "ratingCount": 700
@@ -395,6 +446,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]

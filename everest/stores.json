@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:47:06.163Z",
+  "generatedAt": "2026-12-19T19:08:20.023Z",
   "stores": [
     {
       "slug": "los-lunas",
@@ -74,6 +74,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -161,6 +171,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -242,6 +262,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -329,6 +359,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -403,7 +443,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -483,6 +534,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
