@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:46:34.418Z",
+  "generatedAt": "2026-12-19T19:07:41.751Z",
   "stores": [
     {
       "slug": "dispensary-commerce-city",
@@ -73,6 +73,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -161,6 +171,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -245,6 +265,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -261,7 +291,7 @@
       "state": "CO",
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 438,
+      "ratingCount": 440,
       "lat": 39.9936,
       "lng": -104.8141,
       "shopId": "6217",
@@ -329,6 +359,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -345,7 +385,7 @@
       "state": "CO",
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5730,
+      "ratingCount": 5732,
       "lat": 39.8602127,
       "lng": -105.024465,
       "shopId": "4499",
@@ -409,6 +449,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -497,6 +547,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -581,6 +641,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -661,6 +731,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -822,6 +902,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -902,6 +992,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -990,6 +1090,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1070,6 +1180,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1158,6 +1278,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1174,7 +1304,7 @@
       "state": "CO",
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4607,
+      "ratingCount": 4608,
       "lat": 39.7406829,
       "lng": -104.7642405,
       "shopId": "6958",
@@ -1242,6 +1372,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1258,7 +1398,7 @@
       "state": "CO",
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2633,
+      "ratingCount": 2634,
       "lat": 39.7613559,
       "lng": -104.9820442,
       "shopId": "6963",
@@ -1322,6 +1462,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1406,6 +1556,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1499,7 +1659,7 @@
       "state": "CO",
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2535,
+      "ratingCount": 2534,
       "lat": 37.3486219,
       "lng": -108.5624767,
       "shopId": "6961",
@@ -1564,6 +1724,16 @@
             {
               "open": 480,
               "close": 1260,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
               "closesNextDay": false
             }
           ]
@@ -1647,6 +1817,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1735,6 +1915,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1815,6 +2005,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1903,6 +2103,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -1983,6 +2193,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -2071,6 +2291,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -2151,6 +2381,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -2239,6 +2479,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -2319,6 +2569,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -2407,6 +2667,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "showInMap": true,
@@ -2487,6 +2757,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }

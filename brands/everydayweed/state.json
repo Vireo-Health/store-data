@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:46:34.418Z",
+  "generatedAt": "2026-12-19T19:07:41.751Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -60,6 +60,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -133,6 +143,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-459-7143",
@@ -198,6 +218,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -271,11 +301,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 438
+      "ratingCount": 440
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -340,11 +380,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5730
+      "ratingCount": 5732
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -405,6 +455,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -478,6 +538,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "303-429-9196",
@@ -543,6 +613,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -674,6 +754,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "970-480-0660",
@@ -739,6 +829,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -812,6 +912,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-458-6650",
@@ -877,6 +987,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -950,6 +1070,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "303-993-7548",
@@ -1019,11 +1149,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4607
+      "ratingCount": 4608
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -1088,11 +1228,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2633
+      "ratingCount": 2634
     },
     "aspen-dispensary": {
       "name": "Aspen",
@@ -1153,6 +1303,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1284,11 +1444,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2535
+      "ratingCount": 2534
     },
     "denver-central-park-dispensary": {
       "name": "Central Park",
@@ -1349,6 +1519,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1422,6 +1602,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "970-867-7867",
@@ -1487,6 +1677,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1560,6 +1760,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-446-5490",
@@ -1625,6 +1835,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1698,6 +1918,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "970-225-5421",
@@ -1763,6 +1993,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1836,6 +2076,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 480,
+              "close": 840,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "575-636-2480",
@@ -1901,6 +2151,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1974,6 +2234,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "719-696-8279",
@@ -2039,6 +2309,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
