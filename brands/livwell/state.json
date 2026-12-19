@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:45:55.893Z",
+  "generatedAt": "2026-12-19T19:07:07.122Z",
   "stores": {
     "berthoud-dispensary": {
       "name": "Berthoud",
@@ -60,6 +60,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -133,11 +143,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-756-2385",
       "rating": 4.9,
-      "ratingCount": 1301
+      "ratingCount": 1302
     },
     "denver-tech-center-dispensary": {
       "name": "Denver Tech Center",
@@ -202,11 +222,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-756-7881",
       "rating": 4.9,
-      "ratingCount": 5458
+      "ratingCount": 5462
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -271,11 +301,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "720-612-4343",
       "rating": 4.8,
-      "ratingCount": 1911
+      "ratingCount": 1913
     },
     "fort-collins-dispensary": {
       "name": "Fort Collins",
@@ -336,6 +376,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -409,6 +459,16 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "970-616-6007",
@@ -474,6 +534,16 @@
           "segments": [
             {
               "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -547,11 +617,21 @@
               "closesNextDay": false
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
         }
       ],
       "phone": "303-952-9150",
       "rating": 4.7,
-      "ratingCount": 1698
+      "ratingCount": 1699
     }
   }
 }
