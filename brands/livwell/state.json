@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:07:07.122Z",
+  "generatedAt": "2026-12-20T19:20:00.548Z",
   "stores": {
     "berthoud-dispensary": {
       "name": "Berthoud",
@@ -315,7 +315,7 @@
       ],
       "phone": "720-612-4343",
       "rating": 4.8,
-      "ratingCount": 1913
+      "ratingCount": 1917
     },
     "fort-collins-dispensary": {
       "name": "Fort Collins",
@@ -473,7 +473,7 @@
       ],
       "phone": "970-616-6007",
       "rating": 4.6,
-      "ratingCount": 3791
+      "ratingCount": 3802
     },
     "denver-dia-dispensary": {
       "name": "Tower Road",
