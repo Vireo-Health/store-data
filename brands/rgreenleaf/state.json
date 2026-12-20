@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:06:50.790Z",
+  "generatedAt": "2026-12-20T19:19:46.462Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -78,7 +78,7 @@
       ],
       "phone": "(575) 305-7944",
       "rating": 4.7,
-      "ratingCount": 226
+      "ratingCount": 227
     },
     "dispensary-clovis": {
       "name": "Clovis",
@@ -1016,7 +1016,7 @@
       ],
       "phone": "(505) 522-3613",
       "rating": 4.7,
-      "ratingCount": 360
+      "ratingCount": 361
     }
   }
 }
