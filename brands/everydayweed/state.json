@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:07:41.751Z",
+  "generatedAt": "2026-12-20T19:20:31.676Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -78,7 +78,7 @@
       ],
       "phone": "303-999-0401",
       "rating": 4.7,
-      "ratingCount": 1814
+      "ratingCount": 1834
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -157,7 +157,7 @@
       ],
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2617
+      "ratingCount": 2616
     },
     "denver-dispensary": {
       "name": "DU Denver",
@@ -236,7 +236,7 @@
       ],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2300
+      "ratingCount": 2301
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -394,7 +394,7 @@
       ],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5732
+      "ratingCount": 5734
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -689,7 +689,7 @@
       "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
-      "ratingCount": 625
+      "ratingCount": 626
     },
     "denver-byers-place-dispensary": {
       "name": "Denver Byers Place",
@@ -847,7 +847,7 @@
       ],
       "phone": "970-315-0032",
       "rating": 4.8,
-      "ratingCount": 226
+      "ratingCount": 227
     },
     "wheat-ridge-dispensary": {
       "name": "Denver Sheridan Blvd",
@@ -926,7 +926,7 @@
       ],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1173
+      "ratingCount": 1175
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -1005,7 +1005,7 @@
       ],
       "phone": "970-480-0640",
       "rating": 4.6,
-      "ratingCount": 921
+      "ratingCount": 923
     },
     "aurora-peoria-st-dispensary": {
       "name": "Aurora Peoria",
@@ -1084,7 +1084,7 @@
       ],
       "phone": "303-993-7548",
       "rating": 4.8,
-      "ratingCount": 1785
+      "ratingCount": 1786
     },
     "aurora-buckley-dispensary": {
       "name": "Aurora Buckley",
@@ -1163,7 +1163,7 @@
       ],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4608
+      "ratingCount": 4609
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -1242,7 +1242,7 @@
       ],
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2634
+      "ratingCount": 2635
     },
     "aspen-dispensary": {
       "name": "Aspen",
@@ -1321,7 +1321,7 @@
       ],
       "phone": "970-429-4365",
       "rating": 4.4,
-      "ratingCount": 236
+      "ratingCount": 237
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -1537,7 +1537,7 @@
       ],
       "phone": "720-573-4735",
       "rating": 4.8,
-      "ratingCount": 2067
+      "ratingCount": 2066
     },
     "log-lane-village-dispensary": {
       "name": "Log Lane",
@@ -1695,7 +1695,7 @@
       ],
       "phone": "719-306-0042",
       "rating": 4.9,
-      "ratingCount": 2118
+      "ratingCount": 2119
     },
     "boulder-dispensary": {
       "name": "Boulder",
@@ -1774,7 +1774,7 @@
       ],
       "phone": "720-446-5490",
       "rating": 4.7,
-      "ratingCount": 194
+      "ratingCount": 195
     },
     "breckenridge-dispensary": {
       "name": "Breckenridge",
@@ -1932,7 +1932,7 @@
       ],
       "phone": "970-225-5421",
       "rating": 4.5,
-      "ratingCount": 435
+      "ratingCount": 436
     },
     "fort-collins-smithfield-dispensary": {
       "name": "Fort Collins Smithfield",
@@ -2011,7 +2011,7 @@
       ],
       "phone": "970-225-5420",
       "rating": 4.1,
-      "ratingCount": 660
+      "ratingCount": 659
     },
     "sunland-park-dispensary": {
       "name": "Sunland Park",
@@ -2169,7 +2169,7 @@
       ],
       "phone": "303-758-9114",
       "rating": 4.7,
-      "ratingCount": 1776
+      "ratingCount": 1779
     },
     "pueblo-dispensary": {
       "name": "Pueblo Thatcher",
@@ -2248,7 +2248,7 @@
       ],
       "phone": "719-696-8279",
       "rating": 4.7,
-      "ratingCount": 2218
+      "ratingCount": 2222
     },
     "south-boulder-dispensary": {
       "name": "South Boulder",
