@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:07:25.252Z",
+  "generatedAt": "2026-12-20T19:20:15.249Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -236,7 +236,7 @@
       ],
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2870
+      "ratingCount": 2872
     },
     "highlands-dispensary": {
       "name": "Highlands",
@@ -394,7 +394,7 @@
       ],
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 2000
+      "ratingCount": 2001
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -710,7 +710,7 @@
       ],
       "phone": "(970) 797-2155",
       "rating": 4.6,
-      "ratingCount": 1018
+      "ratingCount": 1017
     },
     "garden-city-dispensary": {
       "name": "Garden City",
@@ -1163,7 +1163,7 @@
       ],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11634
+      "ratingCount": 11637
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
@@ -1242,7 +1242,7 @@
       ],
       "phone": "(719) 547-1009",
       "rating": 4.9,
-      "ratingCount": 1835
+      "ratingCount": 1836
     }
   }
 }
