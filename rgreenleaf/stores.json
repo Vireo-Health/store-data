@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:19:46.462Z",
+  "generatedAt": "2026-12-21T22:38:18.355Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -1493,7 +1493,7 @@
       "state": "NM",
       "phone": "(505) 217-9101",
       "rating": 4.5,
-      "ratingCount": 488,
+      "ratingCount": 487,
       "lat": 35.1281,
       "lng": -106.5194,
       "shopId": "northeast-heights",
@@ -1587,7 +1587,7 @@
       "state": "NM",
       "phone": "(505) 217-9101",
       "rating": 4.5,
-      "ratingCount": 488,
+      "ratingCount": 487,
       "lat": 35.1281,
       "lng": -106.5194,
       "shopId": "northeast-heights",
@@ -1681,7 +1681,7 @@
       "state": "NM",
       "phone": "(505) 522-2122",
       "rating": 4.4,
-      "ratingCount": 284,
+      "ratingCount": 285,
       "lat": 33.4373,
       "lng": -104.523,
       "shopId": "roswell",
@@ -1775,7 +1775,7 @@
       "state": "NM",
       "phone": "(505) 522-2122",
       "rating": 4.4,
-      "ratingCount": 284,
+      "ratingCount": 285,
       "lat": 33.4373,
       "lng": -104.523,
       "shopId": "roswell",
