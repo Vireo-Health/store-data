@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:20:15.249Z",
+  "generatedAt": "2026-12-21T22:38:50.261Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -157,7 +157,7 @@
       ],
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7704
+      "ratingCount": 7705
     },
     "glendale-dispensary": {
       "name": "Glendale",
@@ -236,7 +236,7 @@
       ],
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2872
+      "ratingCount": 2871
     },
     "highlands-dispensary": {
       "name": "Highlands",
@@ -710,7 +710,7 @@
       ],
       "phone": "(970) 797-2155",
       "rating": 4.6,
-      "ratingCount": 1017
+      "ratingCount": 1019
     },
     "garden-city-dispensary": {
       "name": "Garden City",
@@ -1084,7 +1084,7 @@
       "special": [],
       "phone": "(719) 465-3699",
       "rating": 4.9,
-      "ratingCount": 972
+      "ratingCount": 973
     },
     "manitou-springs-dispensary": {
       "name": "Manitou Springs",
@@ -1163,7 +1163,7 @@
       ],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11637
+      "ratingCount": 11639
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
@@ -1242,7 +1242,7 @@
       ],
       "phone": "(719) 547-1009",
       "rating": 4.9,
-      "ratingCount": 1836
+      "ratingCount": 1838
     }
   }
 }
