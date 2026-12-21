@@ -1,10 +1,13 @@
-# Store hours sync — 2026-12-20T19:20:31.676Z
+# Store hours sync — 2026-12-21T22:39:05.396Z
 
 - checked: 30
-- applied: 0
+- applied: 1
 - held for review: 0
 - errors: 0
 - special days: 56
+
+## Applied
+- Denver Mile High: Daily 9am-12am  ->  Daily 9am-11:45pm  [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
 
 ## Special hours
 Published without the review hold — Google already shows these to customers. A wrong one is fixed in Google Business Profile.
@@ -17,7 +20,7 @@ Published without the review hold — Google already shows these to customers. A
 - **northwest-denver-dispensary** — Thu 12/24 8am–8pm (normally 8am–9:45pm); Fri 12/25 9am–8pm (normally 8am–9:45pm)
 - **capitol-hill-dispensary** — Thu 12/24 8am–8pm (normally 9am–11:45pm); Fri 12/25 9am–8pm (normally 9am–11:45pm)
 - **denver-byers-place-dispensary** — Thu 12/24 8am–8pm (normally 10am–8pm); Fri 12/25 9am–8pm (normally 10am–8pm)
-- **mile-high-stadium-dispensary** — Thu 12/24 8am–8pm (normally 9am–12am); Fri 12/25 9am–8pm (normally 9am–12am)
+- **mile-high-stadium-dispensary** — Thu 12/24 8am–8pm (normally 9am–11:45pm); Fri 12/25 9am–8pm (normally 9am–11:45pm)
 - **wheat-ridge-dispensary** — Thu 12/24 8am–8pm (normally 8am–11:45pm); Fri 12/25 9am–8pm (normally 8am–11:45pm)
 - **edgewater-dispensary** — Thu 12/24 8am–8pm (normally 8am–11:45pm); Fri 12/25 9am–8pm (normally 8am–11:45pm)
 - **aurora-peoria-st-dispensary** — Thu 12/24 8am–8pm (normally 9am–11pm); Fri 12/25 9am–8pm (normally 9am–11pm)
@@ -40,6 +43,4 @@ Published without the review hold — Google already shows these to customers. A
 ## Listing audit
 Nothing was published from these — fix the listing in Google Business Profile.
 - **lakewood-dispensary** — listing website points at livwell.com, expected everydayweed.com
-- **pueblo-dispensary** — listing website points at starbudscolorado.com, expected everydayweed.com
-- **south-boulder-dispensary** — listing website points at emeraldfields.com, expected everydayweed.com
 
