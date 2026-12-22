@@ -1,13 +1,10 @@
-# Store hours sync — 2026-12-21T22:39:05.396Z
+# Store hours sync — 2026-12-22T20:52:03.223Z
 
 - checked: 30
-- applied: 1
+- applied: 0
 - held for review: 0
 - errors: 0
 - special days: 56
-
-## Applied
-- Denver Mile High: Daily 9am-12am  ->  Daily 9am-11:45pm  [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
 
 ## Special hours
 Published without the review hold — Google already shows these to customers. A wrong one is fixed in Google Business Profile.
