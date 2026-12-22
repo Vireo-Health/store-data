@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:40:05.285Z",
+  "generatedAt": "2026-12-22T20:52:57.510Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -78,7 +78,7 @@
       ],
       "phone": "303-997-4526",
       "rating": 4.3,
-      "ratingCount": 1220
+      "ratingCount": 1219
     },
     "colorado-springs": {
       "name": "Colorado Springs",
@@ -136,7 +136,7 @@
       "special": [],
       "phone": "719-465-3699",
       "rating": 4.9,
-      "ratingCount": 973
+      "ratingCount": 974
     },
     "lakewood": {
       "name": "Lakewood",
@@ -215,7 +215,7 @@
       ],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2660
+      "ratingCount": 2661
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -510,7 +510,7 @@
       ],
       "phone": "(970) 225-5420",
       "rating": 4.1,
-      "ratingCount": 660
+      "ratingCount": 661
     },
     "fort-collins": {
       "name": "Fort Collins",
