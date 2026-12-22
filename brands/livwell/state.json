@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:38:35.563Z",
+  "generatedAt": "2026-12-22T20:51:33.347Z",
   "stores": {
     "berthoud-dispensary": {
       "name": "Berthoud",
@@ -78,7 +78,7 @@
       ],
       "phone": "970-344-5060",
       "rating": 4.8,
-      "ratingCount": 3040
+      "ratingCount": 3041
     },
     "broomfield-dispensary": {
       "name": "Broomfield",
@@ -236,7 +236,7 @@
       ],
       "phone": "720-756-7881",
       "rating": 4.9,
-      "ratingCount": 5464
+      "ratingCount": 5463
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -394,7 +394,7 @@
       ],
       "phone": "970-484-8380",
       "rating": 4.8,
-      "ratingCount": 7625
+      "ratingCount": 7624
     },
     "garden-city-dispensary": {
       "name": "Garden City",
@@ -631,7 +631,7 @@
       ],
       "phone": "303-952-9150",
       "rating": 4.7,
-      "ratingCount": 1704
+      "ratingCount": 1705
     }
   }
 }
