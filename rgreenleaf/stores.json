@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:38:18.355Z",
+  "generatedAt": "2026-12-22T20:51:15.835Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -197,7 +197,7 @@
       "state": "NM",
       "phone": "(575) 305-9223",
       "rating": 4.9,
-      "ratingCount": 456,
+      "ratingCount": 457,
       "lat": 34.4048,
       "lng": -103.2052,
       "shopId": "clovis",
@@ -291,7 +291,7 @@
       "state": "NM",
       "phone": "(575) 305-9223",
       "rating": 4.9,
-      "ratingCount": 456,
+      "ratingCount": 457,
       "lat": 34.4048,
       "lng": -103.2052,
       "shopId": "clovis",
