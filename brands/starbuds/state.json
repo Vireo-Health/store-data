@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:51:48.067Z",
+  "generatedAt": "2026-12-23T20:42:12.793Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -157,7 +157,7 @@
       ],
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7703
+      "ratingCount": 7704
     },
     "glendale-dispensary": {
       "name": "Glendale",
@@ -236,7 +236,7 @@
       ],
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2872
+      "ratingCount": 2873
     },
     "highlands-dispensary": {
       "name": "Highlands",
@@ -473,7 +473,7 @@
       ],
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2661
+      "ratingCount": 2662
     },
     "north-denver-dispensary": {
       "name": "North Denver",
@@ -1242,7 +1242,7 @@
       ],
       "phone": "(719) 547-1009",
       "rating": 4.9,
-      "ratingCount": 1838
+      "ratingCount": 1839
     }
   }
 }
