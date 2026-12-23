@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:53:41.772Z",
+  "generatedAt": "2026-12-23T20:44:15.135Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -78,7 +78,7 @@
       ],
       "phone": "720-689-2347",
       "rating": 4.7,
-      "ratingCount": 3383
+      "ratingCount": 3385
     },
     "fort-collins": {
       "name": "Fort Collins",
@@ -315,7 +315,7 @@
       ],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5483
+      "ratingCount": 5501
     },
     "peoria": {
       "name": "Peoria",
@@ -394,7 +394,7 @@
       ],
       "phone": "720-501-2370",
       "rating": 4.7,
-      "ratingCount": 4863
+      "ratingCount": 4862
     },
     "potomac": {
       "name": "Potomac",
@@ -473,7 +473,7 @@
       ],
       "phone": "720-501-2371",
       "rating": 4.8,
-      "ratingCount": 2599
+      "ratingCount": 2598
     },
     "quincy-ave": {
       "name": "Quincy Ave.",
@@ -552,7 +552,7 @@
       ],
       "phone": "720-501-2393",
       "rating": 4.7,
-      "ratingCount": 1421
+      "ratingCount": 1420
     },
     "sheridan": {
       "name": "Sheridan",
@@ -631,7 +631,7 @@
       ],
       "phone": "720-689-2349",
       "rating": 4.8,
-      "ratingCount": 1586
+      "ratingCount": 1585
     },
     "westminster": {
       "name": "Westminster",
