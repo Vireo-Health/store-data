@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:41:42.973Z",
+  "generatedAt": "2026-12-24T20:39:02.401Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -385,7 +385,7 @@
       "state": "NM",
       "phone": "505-899-0511",
       "rating": 4.6,
-      "ratingCount": 641,
+      "ratingCount": 642,
       "lat": 35.1989,
       "lng": -106.6267,
       "shopId": "cottonwood",
@@ -479,7 +479,7 @@
       "state": "NM",
       "phone": "505-899-0511",
       "rating": 4.6,
-      "ratingCount": 641,
+      "ratingCount": 642,
       "lat": 35.1989,
       "lng": -106.6267,
       "shopId": "cottonwood",
