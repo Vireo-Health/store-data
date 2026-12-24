@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:41:57.743Z",
+  "generatedAt": "2026-12-24T20:39:18.469Z",
   "stores": {
     "berthoud-dispensary": {
       "name": "Berthoud",
@@ -157,7 +157,7 @@
       ],
       "phone": "720-756-2385",
       "rating": 4.9,
-      "ratingCount": 1303
+      "ratingCount": 1304
     },
     "denver-tech-center-dispensary": {
       "name": "Denver Tech Center",
@@ -236,7 +236,7 @@
       ],
       "phone": "720-756-7881",
       "rating": 4.9,
-      "ratingCount": 5462
+      "ratingCount": 5468
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -315,7 +315,7 @@
       ],
       "phone": "720-612-4343",
       "rating": 4.8,
-      "ratingCount": 1922
+      "ratingCount": 1923
     },
     "fort-collins-dispensary": {
       "name": "Fort Collins",
@@ -394,7 +394,7 @@
       ],
       "phone": "970-484-8380",
       "rating": 4.8,
-      "ratingCount": 7624
+      "ratingCount": 7625
     },
     "garden-city-dispensary": {
       "name": "Garden City",
@@ -473,7 +473,7 @@
       ],
       "phone": "970-616-6007",
       "rating": 4.6,
-      "ratingCount": 3799
+      "ratingCount": 3800
     },
     "denver-dia-dispensary": {
       "name": "Tower Road",
@@ -631,7 +631,7 @@
       ],
       "phone": "303-952-9150",
       "rating": 4.7,
-      "ratingCount": 1704
+      "ratingCount": 1706
     }
   }
 }
