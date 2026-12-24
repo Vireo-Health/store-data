@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:44:15.135Z",
+  "generatedAt": "2026-12-24T20:41:09.510Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -157,7 +157,7 @@
       ],
       "phone": "970-239-3117",
       "rating": 4.8,
-      "ratingCount": 4895
+      "ratingCount": 4898
     },
     "glenwood-springs": {
       "name": "Glenwood Springs",
@@ -315,7 +315,7 @@
       ],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5501
+      "ratingCount": 5518
     },
     "peoria": {
       "name": "Peoria",
@@ -394,7 +394,7 @@
       ],
       "phone": "720-501-2370",
       "rating": 4.7,
-      "ratingCount": 4862
+      "ratingCount": 4866
     },
     "potomac": {
       "name": "Potomac",
@@ -631,7 +631,7 @@
       ],
       "phone": "720-689-2349",
       "rating": 4.8,
-      "ratingCount": 1585
+      "ratingCount": 1586
     },
     "westminster": {
       "name": "Westminster",
@@ -789,7 +789,7 @@
       ],
       "phone": "720-612-7835",
       "rating": 4.9,
-      "ratingCount": 3618
+      "ratingCount": 3619
     }
   }
 }
