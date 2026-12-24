@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:42:12.793Z",
+  "generatedAt": "2026-12-24T20:39:34.532Z",
   "stores": [
     {
       "slug": "south-aurora-quincy-ave",
@@ -197,7 +197,7 @@
       "state": "CO",
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2873,
+      "ratingCount": 2875,
       "lat": 39.70778,
       "lng": -104.94019,
       "shopId": "1767",
@@ -385,7 +385,7 @@
       "state": "CO",
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 2001,
+      "ratingCount": 2002,
       "lat": 39.77658,
       "lng": -105.04804,
       "shopId": "1765",
@@ -479,7 +479,7 @@
       "state": "CO",
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 2001,
+      "ratingCount": 2002,
       "lat": 39.77658,
       "lng": -105.04804,
       "shopId": "1765",
@@ -1043,7 +1043,7 @@
       "state": "CO",
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 786,
+      "ratingCount": 787,
       "lat": 40.39714,
       "lng": -104.69101,
       "shopId": "5364",
@@ -1477,7 +1477,28 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1492,7 +1513,7 @@
       "state": "CO",
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11642,
+      "ratingCount": 11641,
       "lat": 38.85694,
       "lng": -104.89006,
       "shopId": "601",
@@ -1586,7 +1607,7 @@
       "state": "CO",
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11642,
+      "ratingCount": 11641,
       "lat": 38.85694,
       "lng": -104.89006,
       "shopId": "601",

@@ -1,10 +1,10 @@
-# Store hours sync — 2026-12-23T20:42:12.793Z
+# Store hours sync — 2026-12-24T20:39:34.532Z
 
 - checked: 16
 - applied: 0
 - held for review: 0
 - errors: 0
-- special days: 30
+- special days: 32
 
 ## Special hours
 Published without the review hold — Google already shows these to customers. A wrong one is fixed in Google Business Profile.
@@ -21,6 +21,7 @@ Published without the review hold — Google already shows these to customers. A
 - **longmont-dispensary** — Thu 12/24 8am–8pm (normally 8am–9:45pm); Fri 12/25 9am–8pm (normally 8am–9:45pm)
 - **louisville-dispensary** — Thu 12/24 8am–8pm (normally 8am–9:45pm); Fri 12/25 9am–8pm (normally 8am–9:45pm)
 - **niwot-dispensary** — Thu 12/24 8am–8pm (normally 9am–8:45pm); Fri 12/25 9am–8pm (normally 9am–8:45pm)
+- **colorado-springs-dispensary** — Thu 12/24 8am–8pm (normally 8am–9pm); Fri 12/25 9am–8pm (normally 8am–9pm)
 - **manitou-springs-dispensary** — Thu 12/24 8am–8pm (normally 8am–11:45pm); Fri 12/25 9am–8pm (normally 8am–11:45pm)
 - **pueblo-west-dispensary** — Thu 12/24 8am–8pm (normally 9am–11pm); Fri 12/25 9am–8pm (normally 9am–11pm)
 
