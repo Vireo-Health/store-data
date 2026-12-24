@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:43:15.703Z",
+  "generatedAt": "2026-12-24T20:40:38.489Z",
   "stores": [
     {
       "slug": "denver",
@@ -161,7 +161,28 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -270,7 +291,7 @@
       "state": "CO",
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 786,
+      "ratingCount": 787,
       "lat": 40.39714,
       "lng": -104.69101,
       "shopId": "5365",
@@ -364,7 +385,7 @@
       "state": "CO",
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3799,
+      "ratingCount": 3800,
       "lat": 40.39387019999999,
       "lng": -104.6918357,
       "shopId": "6971",
@@ -458,7 +479,7 @@
       "state": "CO",
       "phone": "(303) 484-8853",
       "rating": 4.9,
-      "ratingCount": 2448,
+      "ratingCount": 2449,
       "lat": 39.6494539,
       "lng": -105.0807339,
       "shopId": "6973",
@@ -531,7 +552,7 @@
       "state": "CO",
       "phone": "(970) 225-5420",
       "rating": 4.1,
-      "ratingCount": 661,
+      "ratingCount": 662,
       "lat": 40.578,
       "lng": -105.0031,
       "shopId": null,

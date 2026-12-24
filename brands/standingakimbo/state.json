@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:43:15.703Z",
+  "generatedAt": "2026-12-24T20:40:38.489Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -133,7 +133,28 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-24",
+          "segments": [
+            {
+              "open": 480,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "719-465-3699",
       "rating": 4.9,
       "ratingCount": 974
@@ -294,7 +315,7 @@
       ],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 786
+      "ratingCount": 787
     },
     "garden-city-medical-dispensary": {
       "name": "Garden City - 2647 8th Ave",
@@ -373,7 +394,7 @@
       ],
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3799
+      "ratingCount": 3800
     },
     "belmar-medical-dispensary": {
       "name": "Lakewood - 3600 S Wadsworth",
@@ -431,7 +452,7 @@
       "special": [],
       "phone": "(303) 484-8853",
       "rating": 4.9,
-      "ratingCount": 2448
+      "ratingCount": 2449
     },
     "fort-collins-smithfield-medical-dispensary": {
       "name": "Ft Collins - Smithfield",
@@ -489,7 +510,7 @@
       "special": [],
       "phone": "(970) 225-5420",
       "rating": 4.1,
-      "ratingCount": 661
+      "ratingCount": 662
     },
     "fort-collins": {
       "name": "Fort Collins",
