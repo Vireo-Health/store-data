@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:42:27.374Z",
+  "generatedAt": "2026-12-24T20:39:50.951Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -67,8 +67,8 @@
         }
       ],
       "phone": "303-999-0401",
-      "rating": 4.7,
-      "ratingCount": 1838
+      "rating": 4.8,
+      "ratingCount": 1889
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -344,7 +344,7 @@
       ],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5735
+      "ratingCount": 5734
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -667,7 +667,7 @@
       "special": [],
       "phone": "970-480-0660",
       "rating": 4.6,
-      "ratingCount": 580
+      "ratingCount": 583
     },
     "mile-high-stadium-dispensary": {
       "name": "Denver Mile High",
@@ -943,7 +943,7 @@
       ],
       "phone": "303-993-7548",
       "rating": 4.8,
-      "ratingCount": 1786
+      "ratingCount": 1787
     },
     "aurora-buckley-dispensary": {
       "name": "Aurora Buckley",
@@ -1012,7 +1012,7 @@
       ],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4608
+      "ratingCount": 4609
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -1139,7 +1139,7 @@
       "special": [],
       "phone": "970-429-4365",
       "rating": 4.4,
-      "ratingCount": 238
+      "ratingCount": 240
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -1197,7 +1197,7 @@
       "special": [],
       "phone": "303-484-8853",
       "rating": 4.9,
-      "ratingCount": 2448
+      "ratingCount": 2449
     },
     "cortez-dispensary": {
       "name": "Cortez",
@@ -1335,7 +1335,7 @@
       ],
       "phone": "720-573-4735",
       "rating": 4.8,
-      "ratingCount": 2064
+      "ratingCount": 2063
     },
     "log-lane-village-dispensary": {
       "name": "Log Lane",
@@ -1680,7 +1680,7 @@
       ],
       "phone": "970-225-5421",
       "rating": 4.5,
-      "ratingCount": 436
+      "ratingCount": 437
     },
     "fort-collins-smithfield-dispensary": {
       "name": "Fort Collins Smithfield",
@@ -1738,7 +1738,7 @@
       "special": [],
       "phone": "970-225-5420",
       "rating": 4.1,
-      "ratingCount": 661
+      "ratingCount": 662
     },
     "sunland-park-dispensary": {
       "name": "Sunland Park",
@@ -1807,7 +1807,7 @@
       ],
       "phone": "575-636-2480",
       "rating": 4.8,
-      "ratingCount": 740
+      "ratingCount": 741
     },
     "denver-colorado-blvd-dispensary": {
       "name": "Colorado Blvd",
@@ -1876,7 +1876,7 @@
       ],
       "phone": "303-758-9114",
       "rating": 4.7,
-      "ratingCount": 1781
+      "ratingCount": 1780
     },
     "pueblo-dispensary": {
       "name": "Pueblo Thatcher",
