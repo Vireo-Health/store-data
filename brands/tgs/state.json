@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:41:09.510Z",
+  "generatedAt": "2026-12-25T20:35:19.380Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -315,7 +315,7 @@
       ],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5518
+      "ratingCount": 5530
     },
     "peoria": {
       "name": "Peoria",
@@ -394,7 +394,7 @@
       ],
       "phone": "720-501-2370",
       "rating": 4.7,
-      "ratingCount": 4866
+      "ratingCount": 4867
     },
     "potomac": {
       "name": "Potomac",
