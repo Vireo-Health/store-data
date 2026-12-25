@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:39:34.532Z",
+  "generatedAt": "2026-12-25T20:33:43.772Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -236,7 +236,7 @@
       ],
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2875
+      "ratingCount": 2876
     },
     "highlands-dispensary": {
       "name": "Highlands",
@@ -394,7 +394,7 @@
       ],
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 2002
+      "ratingCount": 2003
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -789,7 +789,7 @@
       ],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 787
+      "ratingCount": 788
     },
     "longmont-dispensary": {
       "name": "Longmont",
@@ -1184,7 +1184,7 @@
       ],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11641
+      "ratingCount": 11640
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
