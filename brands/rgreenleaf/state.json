@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:39:02.401Z",
+  "generatedAt": "2026-12-25T20:33:12.121Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -700,7 +700,7 @@
       ],
       "phone": "(505) 217-9101",
       "rating": 4.5,
-      "ratingCount": 490
+      "ratingCount": 491
     },
     "dispensary-roswell": {
       "name": "Roswell",
@@ -858,7 +858,7 @@
       ],
       "phone": "505-962-2161",
       "rating": 4.3,
-      "ratingCount": 203
+      "ratingCount": 202
     },
     "dispensary-albuquerque-west-side": {
       "name": "Westside",
@@ -937,7 +937,7 @@
       ],
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 903
+      "ratingCount": 904
     },
     "dispensary-albuquerque-yale": {
       "name": "Yale",
