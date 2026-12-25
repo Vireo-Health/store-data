@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:39:50.951Z",
+  "generatedAt": "2026-12-25T20:33:59.487Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -59,7 +59,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -68,7 +68,7 @@
       ],
       "phone": "303-999-0401",
       "rating": 4.8,
-      "ratingCount": 1889
+      "ratingCount": 1908
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -128,7 +128,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -137,7 +137,7 @@
       ],
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2617
+      "ratingCount": 2620
     },
     "denver-dispensary": {
       "name": "DU Denver",
@@ -197,7 +197,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -206,7 +206,7 @@
       ],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2312
+      "ratingCount": 2315
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -266,7 +266,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -335,7 +335,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -344,7 +344,7 @@
       ],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5734
+      "ratingCount": 5735
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -473,7 +473,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -482,7 +482,7 @@
       ],
       "phone": "303-429-9196",
       "rating": 4.9,
-      "ratingCount": 3760
+      "ratingCount": 3761
     },
     "capitol-hill-dispensary": {
       "name": "Denver Capitol Hill",
@@ -606,7 +606,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "phone": "720-458-6450",
       "rating": 4.7,
       "ratingCount": 627
@@ -667,56 +678,56 @@
       "special": [],
       "phone": "970-480-0660",
       "rating": 4.6,
-      "ratingCount": 583
+      "ratingCount": 584
     },
     "mile-high-stadium-dispensary": {
       "name": "Denver Mile High",
       "week": [
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
@@ -796,7 +807,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -805,7 +816,7 @@
       ],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1179
+      "ratingCount": 1180
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -865,7 +876,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1003,7 +1014,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1196,8 +1207,8 @@
       ],
       "special": [],
       "phone": "303-484-8853",
-      "rating": 4.9,
-      "ratingCount": 2449
+      "rating": 4.8,
+      "ratingCount": 2452
     },
     "cortez-dispensary": {
       "name": "Cortez",
@@ -1326,7 +1337,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1335,7 +1346,7 @@
       ],
       "phone": "720-573-4735",
       "rating": 4.8,
-      "ratingCount": 2063
+      "ratingCount": 2065
     },
     "log-lane-village-dispensary": {
       "name": "Log Lane",
@@ -1395,7 +1406,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1464,7 +1475,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1533,7 +1544,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1602,7 +1613,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1671,7 +1682,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1735,7 +1746,12 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": []
+        }
+      ],
       "phone": "970-225-5420",
       "rating": 4.1,
       "ratingCount": 662
@@ -1807,7 +1823,7 @@
       ],
       "phone": "575-636-2480",
       "rating": 4.8,
-      "ratingCount": 741
+      "ratingCount": 742
     },
     "denver-colorado-blvd-dispensary": {
       "name": "Colorado Blvd",
@@ -1867,7 +1883,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -2005,7 +2021,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }

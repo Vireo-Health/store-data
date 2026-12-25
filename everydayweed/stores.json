@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:39:50.951Z",
+  "generatedAt": "2026-12-25T20:33:59.487Z",
   "stores": [
     {
       "slug": "dispensary-commerce-city",
@@ -9,7 +9,7 @@
       "state": "CO",
       "phone": "303-999-0401",
       "rating": 4.8,
-      "ratingCount": 1889,
+      "ratingCount": 1908,
       "lat": 39.8029,
       "lng": -104.9313,
       "shopId": "1758",
@@ -72,7 +72,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -93,7 +93,7 @@
       "state": "CO",
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2617,
+      "ratingCount": 2620,
       "lat": 39.7471,
       "lng": -104.8702,
       "shopId": "1764",
@@ -156,7 +156,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -177,7 +177,7 @@
       "state": "CO",
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2312,
+      "ratingCount": 2315,
       "lat": 39.6784,
       "lng": -104.9682,
       "shopId": "1760",
@@ -240,7 +240,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -324,7 +324,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -345,7 +345,7 @@
       "state": "CO",
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5734,
+      "ratingCount": 5735,
       "lat": 39.8602127,
       "lng": -105.024465,
       "shopId": "4499",
@@ -408,7 +408,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -513,7 +513,7 @@
       "state": "CO",
       "phone": "303-429-9196",
       "rating": 4.9,
-      "ratingCount": 3760,
+      "ratingCount": 3761,
       "lat": 39.782,
       "lng": -105.0147,
       "shopId": "1761",
@@ -576,7 +576,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -739,7 +739,18 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": [
+            {
+              "open": 540,
+              "close": 1200,
+              "closesNextDay": false
+            }
+          ]
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -754,7 +765,7 @@
       "state": "CO",
       "phone": "970-480-0660",
       "rating": 4.6,
-      "ratingCount": 583,
+      "ratingCount": 584,
       "lat": 39.7117,
       "lng": -104.999,
       "shopId": "456",
@@ -832,54 +843,54 @@
       "lng": -105.0257,
       "shopId": "7021",
       "timezone": "America/Denver",
-      "hours": "Daily 9am-11:45pm",
-      "hoursDotted": "Daily 9am–11:45pm",
+      "hours": "Daily 8am-11:45pm",
+      "hoursDotted": "Daily 8am–11:45pm",
       "week": [
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
         ],
         [
           {
-            "open": 540,
+            "open": 480,
             "close": 1425,
             "closesNextDay": false
           }
@@ -911,7 +922,7 @@
       "state": "CO",
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1179,
+      "ratingCount": 1180,
       "lat": 39.7731,
       "lng": -105.0534,
       "shopId": "412",
@@ -974,7 +985,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1058,7 +1069,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1226,7 +1237,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1403,8 +1414,8 @@
       "city": "Lakewood",
       "state": "CO",
       "phone": "303-484-8853",
-      "rating": 4.9,
-      "ratingCount": 2449,
+      "rating": 4.8,
+      "ratingCount": 2452,
       "lat": 39.6494539,
       "lng": -105.0807339,
       "shopId": "6957",
@@ -1561,7 +1572,7 @@
       "state": "CO",
       "phone": "720-573-4735",
       "rating": 4.8,
-      "ratingCount": 2063,
+      "ratingCount": 2065,
       "lat": 39.771911,
       "lng": -104.9080879,
       "shopId": "6964",
@@ -1624,7 +1635,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1708,7 +1719,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1792,7 +1803,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1876,7 +1887,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -1960,7 +1971,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -2044,7 +2055,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -2123,7 +2134,12 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": []
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -2138,7 +2154,7 @@
       "state": "NM",
       "phone": "575-636-2480",
       "rating": 4.8,
-      "ratingCount": 741,
+      "ratingCount": 742,
       "lat": 31.8019,
       "lng": -106.5645,
       "shopId": "4957",
@@ -2285,7 +2301,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
@@ -2453,7 +2469,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }
