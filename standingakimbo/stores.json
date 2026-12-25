@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:40:38.489Z",
+  "generatedAt": "2026-12-25T20:34:54.077Z",
   "stores": [
     {
       "slug": "denver",
@@ -9,7 +9,7 @@
       "state": "CO",
       "phone": "303-997-4526",
       "rating": 4.3,
-      "ratingCount": 1219,
+      "ratingCount": 1220,
       "lat": 39.769447,
       "lng": -104.9996229,
       "shopId": "5531",
@@ -291,7 +291,7 @@
       "state": "CO",
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 787,
+      "ratingCount": 788,
       "lat": 40.39714,
       "lng": -104.69101,
       "shopId": "5365",
@@ -385,7 +385,7 @@
       "state": "CO",
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3800,
+      "ratingCount": 3802,
       "lat": 40.39387019999999,
       "lng": -104.6918357,
       "shopId": "6971",
@@ -478,8 +478,8 @@
       "city": "Lakewood",
       "state": "CO",
       "phone": "(303) 484-8853",
-      "rating": 4.9,
-      "ratingCount": 2449,
+      "rating": 4.8,
+      "ratingCount": 2452,
       "lat": 39.6494539,
       "lng": -105.0807339,
       "shopId": "6973",
@@ -610,7 +610,12 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": []
+        }
+      ],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -782,7 +787,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }

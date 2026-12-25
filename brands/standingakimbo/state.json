@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:40:38.489Z",
+  "generatedAt": "2026-12-25T20:34:54.077Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -78,7 +78,7 @@
       ],
       "phone": "303-997-4526",
       "rating": 4.3,
-      "ratingCount": 1219
+      "ratingCount": 1220
     },
     "colorado-springs": {
       "name": "Colorado Springs",
@@ -315,7 +315,7 @@
       ],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 787
+      "ratingCount": 788
     },
     "garden-city-medical-dispensary": {
       "name": "Garden City - 2647 8th Ave",
@@ -394,7 +394,7 @@
       ],
       "phone": "(970) 616-6007",
       "rating": 4.6,
-      "ratingCount": 3800
+      "ratingCount": 3802
     },
     "belmar-medical-dispensary": {
       "name": "Lakewood - 3600 S Wadsworth",
@@ -451,8 +451,8 @@
       ],
       "special": [],
       "phone": "(303) 484-8853",
-      "rating": 4.9,
-      "ratingCount": 2449
+      "rating": 4.8,
+      "ratingCount": 2452
     },
     "fort-collins-smithfield-medical-dispensary": {
       "name": "Ft Collins - Smithfield",
@@ -507,7 +507,12 @@
           }
         ]
       ],
-      "special": [],
+      "special": [
+        {
+          "date": "2026-12-25",
+          "segments": []
+        }
+      ],
       "phone": "(970) 225-5420",
       "rating": 4.1,
       "ratingCount": 662
@@ -649,7 +654,7 @@
           "date": "2026-12-25",
           "segments": [
             {
-              "open": 480,
+              "open": 540,
               "close": 1200,
               "closesNextDay": false
             }

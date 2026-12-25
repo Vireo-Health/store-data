@@ -322,6 +322,15 @@
         "opens": "08:00",
         "closes": "19:45"
       }
+    ],
+    "specialOpeningHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "validFrom": "2026-12-25",
+        "validThrough": "2026-12-25",
+        "opens": "00:00",
+        "closes": "00:00"
+      }
     ]
   },
   "fort-collins": {
@@ -414,7 +423,7 @@
         "@type": "OpeningHoursSpecification",
         "validFrom": "2026-12-25",
         "validThrough": "2026-12-25",
-        "opens": "08:00",
+        "opens": "09:00",
         "closes": "20:00"
       }
     ]
