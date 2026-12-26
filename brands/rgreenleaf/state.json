@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:33:12.121Z",
+  "generatedAt": "2026-12-26T19:25:02.646Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -55,16 +55,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -135,16 +125,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -214,16 +194,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -236,7 +206,7 @@
       ],
       "phone": "505-899-0511",
       "rating": 4.6,
-      "ratingCount": 642
+      "ratingCount": 643
     },
     "dispensary-grants": {
       "name": "Grants",
@@ -362,16 +332,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -440,16 +400,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -520,16 +470,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -598,16 +538,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -678,16 +608,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -756,16 +676,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -836,16 +746,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -915,16 +815,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -993,16 +883,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
