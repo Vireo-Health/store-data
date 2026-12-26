@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:35:19.380Z",
+  "generatedAt": "2026-12-26T19:27:15.792Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -55,16 +55,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -135,16 +125,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -213,16 +193,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -293,16 +263,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -315,7 +275,7 @@
       ],
       "phone": "720-399-6842",
       "rating": 4.8,
-      "ratingCount": 5530
+      "ratingCount": 5541
     },
     "peoria": {
       "name": "Peoria",
@@ -371,16 +331,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -451,16 +401,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -530,16 +470,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -552,7 +482,7 @@
       ],
       "phone": "720-501-2393",
       "rating": 4.7,
-      "ratingCount": 1420
+      "ratingCount": 1421
     },
     "sheridan": {
       "name": "Sheridan",
@@ -609,16 +539,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -631,7 +551,7 @@
       ],
       "phone": "720-689-2349",
       "rating": 4.8,
-      "ratingCount": 1586
+      "ratingCount": 1585
     },
     "westminster": {
       "name": "Westminster",
@@ -688,16 +608,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -710,7 +620,7 @@
       ],
       "phone": "720-501-2378",
       "rating": 4.8,
-      "ratingCount": 3946
+      "ratingCount": 3947
     },
     "wewatta-st": {
       "name": "Wewatta St.",
@@ -767,16 +677,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -789,7 +689,7 @@
       ],
       "phone": "720-612-7835",
       "rating": 4.9,
-      "ratingCount": 3619
+      "ratingCount": 3621
     }
   }
 }
