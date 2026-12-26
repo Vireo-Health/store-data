@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:34:38.003Z",
+  "generatedAt": "2026-12-26T19:26:19.602Z",
   "stores": [
     {
       "slug": "los-lunas",
@@ -68,16 +68,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -163,16 +153,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -257,16 +237,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -350,16 +320,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -469,7 +429,7 @@
       "state": "NM",
       "phone": "(505) 293-1249",
       "rating": 4.8,
-      "ratingCount": 710,
+      "ratingCount": 711,
       "lat": 35.1437,
       "lng": -106.5163,
       "shopId": "4379",
@@ -528,16 +488,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [

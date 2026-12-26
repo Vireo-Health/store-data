@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:34:38.003Z",
+  "generatedAt": "2026-12-26T19:26:19.602Z",
   "stores": {
     "los-lunas": {
       "name": "Los Lunas",
@@ -55,16 +55,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -135,16 +125,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -214,16 +194,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -292,16 +262,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -441,16 +401,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1260,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -463,7 +413,7 @@
       ],
       "phone": "(505) 293-1249",
       "rating": 4.8,
-      "ratingCount": 710
+      "ratingCount": 711
     }
   }
 }
