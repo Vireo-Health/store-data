@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:34:54.077Z",
+  "generatedAt": "2026-12-26T19:26:33.999Z",
   "stores": [
     {
       "slug": "denver",
@@ -69,16 +69,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -103,7 +93,7 @@
       "state": "CO",
       "phone": "719-465-3699",
       "rating": 4.9,
-      "ratingCount": 974,
+      "ratingCount": 975,
       "lat": 38.83405,
       "lng": -104.81498,
       "shopId": "5532",
@@ -163,16 +153,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -197,7 +177,7 @@
       "state": "CO",
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2662,
+      "ratingCount": 2663,
       "lat": 39.71166,
       "lng": -105.082,
       "shopId": "6368",
@@ -257,16 +237,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -291,7 +261,7 @@
       "state": "CO",
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 788,
+      "ratingCount": 789,
       "lat": 40.39714,
       "lng": -104.69101,
       "shopId": "5365",
@@ -350,16 +320,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -444,16 +404,6 @@
         ]
       ],
       "special": [
-        {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "segments": [
@@ -552,7 +502,7 @@
       "state": "CO",
       "phone": "(970) 225-5420",
       "rating": 4.1,
-      "ratingCount": 662,
+      "ratingCount": 663,
       "lat": 40.578,
       "lng": -105.0031,
       "shopId": null,
@@ -690,16 +640,6 @@
       ],
       "special": [
         {
-          "date": "2026-12-24",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        },
-        {
           "date": "2026-12-25",
           "segments": [
             {
@@ -724,7 +664,7 @@
       "state": "CO",
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 440,
+      "ratingCount": 441,
       "lat": 39.997363,
       "lng": -104.813406,
       "shopId": "6877",
