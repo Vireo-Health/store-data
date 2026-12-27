@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:25:02.646Z",
+  "generatedAt": "2026-12-27T19:47:15.606Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -67,18 +67,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 11,
       "type": "rec",
@@ -151,18 +140,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 12,
       "type": "med",
@@ -235,18 +213,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 13,
       "type": "rec",
@@ -319,18 +286,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 14,
       "type": "med",
@@ -403,18 +359,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 1,
       "type": "rec",
@@ -487,18 +432,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 2,
       "type": "med",
@@ -571,18 +505,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 15,
       "type": "rec",
@@ -655,18 +578,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 16,
       "type": "med",
@@ -739,18 +651,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 17,
       "type": "rec",
@@ -823,18 +724,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 18,
       "type": "med",
@@ -849,7 +739,7 @@
       "state": "NM",
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 539,
+      "ratingCount": 538,
       "lat": 32.3199,
       "lng": -106.7637,
       "shopId": "las-cruces",
@@ -907,18 +797,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 19,
       "type": "rec",
@@ -933,7 +812,7 @@
       "state": "NM",
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 539,
+      "ratingCount": 538,
       "lat": 32.3199,
       "lng": -106.7637,
       "shopId": "las-cruces",
@@ -991,18 +870,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 20,
       "type": "med",
@@ -1075,18 +943,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 21,
       "type": "rec",
@@ -1159,18 +1016,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 22,
       "type": "med",
@@ -1243,18 +1089,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 3,
       "type": "rec",
@@ -1327,18 +1162,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 4,
       "type": "med",
@@ -1411,18 +1235,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 5,
       "type": "rec",
@@ -1495,18 +1308,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 6,
       "type": "med",
@@ -1521,7 +1323,7 @@
       "state": "NM",
       "phone": "(505) 522-2122",
       "rating": 4.4,
-      "ratingCount": 285,
+      "ratingCount": 286,
       "lat": 33.4373,
       "lng": -104.523,
       "shopId": "roswell",
@@ -1579,18 +1381,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 23,
       "type": "rec",
@@ -1605,7 +1396,7 @@
       "state": "NM",
       "phone": "(505) 522-2122",
       "rating": 4.4,
-      "ratingCount": 285,
+      "ratingCount": 286,
       "lat": 33.4373,
       "lng": -104.523,
       "shopId": "roswell",
@@ -1663,18 +1454,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 24,
       "type": "med",
@@ -1689,7 +1469,7 @@
       "state": "NM",
       "phone": "505-962-2161",
       "rating": 4.3,
-      "ratingCount": 202,
+      "ratingCount": 203,
       "lat": 35.6619,
       "lng": -105.9613,
       "shopId": "santa-fe",
@@ -1747,18 +1527,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 25,
       "type": "rec",
@@ -1773,7 +1542,7 @@
       "state": "NM",
       "phone": "505-962-2161",
       "rating": 4.3,
-      "ratingCount": 202,
+      "ratingCount": 203,
       "lat": 35.6619,
       "lng": -105.9613,
       "shopId": "santa-fe",
@@ -1831,18 +1600,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 26,
       "type": "med",
@@ -1857,7 +1615,7 @@
       "state": "NM",
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 904,
+      "ratingCount": 903,
       "lat": 35.1345,
       "lng": -106.7095,
       "shopId": "westside",
@@ -1915,18 +1673,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 7,
       "type": "rec",
@@ -1941,7 +1688,7 @@
       "state": "NM",
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 904,
+      "ratingCount": 903,
       "lat": 35.1345,
       "lng": -106.7095,
       "shopId": "westside",
@@ -1999,18 +1746,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 8,
       "type": "med",
@@ -2083,18 +1819,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 9,
       "type": "rec",
@@ -2167,18 +1892,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": 10,
       "type": "med",

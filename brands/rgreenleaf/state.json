@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:25:02.646Z",
+  "generatedAt": "2026-12-27T19:47:15.606Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -54,18 +54,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(575) 305-7944",
       "rating": 4.7,
       "ratingCount": 228
@@ -123,18 +112,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(575) 305-9223",
       "rating": 4.9,
       "ratingCount": 457
@@ -192,18 +170,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "505-899-0511",
       "rating": 4.6,
       "ratingCount": 643
@@ -261,18 +228,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 287-5383",
       "rating": 4.7,
       "ratingCount": 513
@@ -330,18 +286,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 217-9103",
       "rating": 4.7,
       "ratingCount": 209
@@ -399,21 +344,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(575) 366-9072",
       "rating": 4.6,
-      "ratingCount": 539
+      "ratingCount": 538
     },
     "dispensary-las-vegas-nm": {
       "name": "Las Vegas",
@@ -468,18 +402,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "505-962-2155",
       "rating": 4.7,
       "ratingCount": 206
@@ -537,18 +460,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "505-217-9086",
       "rating": 4.5,
       "ratingCount": 1217
@@ -606,18 +518,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 217-9101",
       "rating": 4.5,
       "ratingCount": 491
@@ -675,21 +576,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 522-2122",
       "rating": 4.4,
-      "ratingCount": 285
+      "ratingCount": 286
     },
     "dispensary-santa-fe": {
       "name": "Santa Fe",
@@ -744,21 +634,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "505-962-2161",
       "rating": 4.3,
-      "ratingCount": 202
+      "ratingCount": 203
     },
     "dispensary-albuquerque-west-side": {
       "name": "Westside",
@@ -813,21 +692,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 904
+      "ratingCount": 903
     },
     "dispensary-albuquerque-yale": {
       "name": "Yale",
@@ -882,18 +750,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 840,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(505) 522-3613",
       "rating": 4.7,
       "ratingCount": 362
