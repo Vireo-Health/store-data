@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:27:15.792Z",
+  "generatedAt": "2026-12-27T19:50:09.269Z",
   "stores": {
     "edgewater": {
       "name": "Edgewater",
@@ -54,21 +54,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-689-2347",
       "rating": 4.7,
-      "ratingCount": 3385
+      "ratingCount": 3387
     },
     "fort-collins": {
       "name": "Fort Collins",
@@ -123,21 +112,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-239-3117",
       "rating": 4.8,
-      "ratingCount": 4898
+      "ratingCount": 4897
     },
     "glenwood-springs": {
       "name": "Glenwood Springs",
@@ -192,18 +170,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-760-0287",
       "rating": 4.9,
       "ratingCount": 1064
@@ -261,18 +228,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-399-6842",
       "rating": 4.8,
       "ratingCount": 5541
@@ -330,21 +286,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-501-2370",
       "rating": 4.7,
-      "ratingCount": 4867
+      "ratingCount": 4868
     },
     "potomac": {
       "name": "Potomac",
@@ -399,21 +344,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-501-2371",
       "rating": 4.8,
-      "ratingCount": 2598
+      "ratingCount": 2599
     },
     "quincy-ave": {
       "name": "Quincy Ave.",
@@ -468,18 +402,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-501-2393",
       "rating": 4.7,
       "ratingCount": 1421
@@ -537,18 +460,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-689-2349",
       "rating": 4.8,
       "ratingCount": 1585
@@ -606,18 +518,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-501-2378",
       "rating": 4.8,
       "ratingCount": 3947
@@ -675,20 +576,9 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-612-7835",
-      "rating": 4.9,
+      "rating": 4.8,
       "ratingCount": 3621
     }
   }
