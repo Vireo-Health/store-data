@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:25:46.077Z",
+  "generatedAt": "2026-12-27T19:48:18.776Z",
   "stores": [
     {
       "slug": "dispensary-commerce-city",
@@ -9,7 +9,7 @@
       "state": "CO",
       "phone": "303-999-0401",
       "rating": 4.8,
-      "ratingCount": 1930,
+      "ratingCount": 1961,
       "lat": 39.8029,
       "lng": -104.9313,
       "shopId": "1758",
@@ -67,18 +67,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -151,18 +140,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -177,7 +155,7 @@
       "state": "CO",
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2315,
+      "ratingCount": 2316,
       "lat": 39.6784,
       "lng": -104.9682,
       "shopId": "1760",
@@ -235,18 +213,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -319,18 +286,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -345,7 +301,7 @@
       "state": "CO",
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5735,
+      "ratingCount": 5736,
       "lat": 39.8602127,
       "lng": -105.024465,
       "shopId": "4499",
@@ -403,18 +359,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -429,7 +374,7 @@
       "state": "CO",
       "phone": "720-458-6950",
       "rating": 4.4,
-      "ratingCount": 998,
+      "ratingCount": 999,
       "lat": 39.726,
       "lng": -104.8116,
       "shopId": "458",
@@ -487,18 +432,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -571,18 +505,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -597,7 +520,7 @@
       "state": "CO",
       "phone": "720-505-5887",
       "rating": 4.7,
-      "ratingCount": 546,
+      "ratingCount": 545,
       "lat": 39.7361641,
       "lng": -104.9830365,
       "shopId": "436",
@@ -655,18 +578,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -739,18 +651,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -838,7 +739,7 @@
       "state": "CO",
       "phone": "970-315-0032",
       "rating": 4.8,
-      "ratingCount": 231,
+      "ratingCount": 233,
       "lat": 39.7461,
       "lng": -105.0257,
       "shopId": "7021",
@@ -896,18 +797,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -922,7 +812,7 @@
       "state": "CO",
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1180,
+      "ratingCount": 1179,
       "lat": 39.7731,
       "lng": -105.0534,
       "shopId": "412",
@@ -980,18 +870,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1064,18 +943,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1148,18 +1016,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1174,7 +1031,7 @@
       "state": "CO",
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4610,
+      "ratingCount": 4611,
       "lat": 39.7406829,
       "lng": -104.7642405,
       "shopId": "6958",
@@ -1232,18 +1089,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1258,7 +1104,7 @@
       "state": "CO",
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2631,
+      "ratingCount": 2632,
       "lat": 39.7613559,
       "lng": -104.9820442,
       "shopId": "6963",
@@ -1316,18 +1162,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1415,7 +1250,7 @@
       "state": "CO",
       "phone": "303-484-8853",
       "rating": 4.8,
-      "ratingCount": 2452,
+      "ratingCount": 2453,
       "lat": 39.6494539,
       "lng": -105.0807339,
       "shopId": "6957",
@@ -1488,7 +1323,7 @@
       "state": "CO",
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2536,
+      "ratingCount": 2537,
       "lat": 37.3486219,
       "lng": -108.5624767,
       "shopId": "6961",
@@ -1546,18 +1381,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1630,18 +1454,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1714,18 +1527,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1798,18 +1600,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1882,18 +1673,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1966,18 +1746,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -1992,7 +1761,7 @@
       "state": "CO",
       "phone": "970-225-5421",
       "rating": 4.5,
-      "ratingCount": 437,
+      "ratingCount": 438,
       "lat": 40.5761,
       "lng": -105.076,
       "shopId": "6993",
@@ -2050,18 +1819,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -2134,12 +1892,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": []
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -2154,7 +1907,7 @@
       "state": "NM",
       "phone": "575-636-2480",
       "rating": 4.8,
-      "ratingCount": 742,
+      "ratingCount": 741,
       "lat": 31.8019,
       "lng": -106.5645,
       "shopId": "4957",
@@ -2212,18 +1965,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -2296,18 +2038,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -2322,7 +2053,7 @@
       "state": "CO",
       "phone": "719-696-8279",
       "rating": 4.7,
-      "ratingCount": 2224,
+      "ratingCount": 2223,
       "lat": 38.2585762,
       "lng": -104.6661711,
       "shopId": "4651",
@@ -2380,18 +2111,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -2464,18 +2184,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,

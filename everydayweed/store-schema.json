@@ -32,15 +32,6 @@
         "opens": "08:00",
         "closes": "21:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "north-aurora-dispensary": {
@@ -83,15 +74,6 @@
         "opens": "08:00",
         "closes": "22:00"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "denver-dispensary": {
@@ -126,15 +108,6 @@
         ],
         "opens": "08:00",
         "closes": "23:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -171,15 +144,6 @@
         "opens": "08:00",
         "closes": "23:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "federal-heights-dispensary": {
@@ -214,15 +178,6 @@
         ],
         "opens": "08:00",
         "closes": "23:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -259,15 +214,6 @@
         "opens": "09:00",
         "closes": "22:00"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "northwest-denver-dispensary": {
@@ -302,15 +248,6 @@
         ],
         "opens": "08:00",
         "closes": "21:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -347,15 +284,6 @@
         "opens": "09:00",
         "closes": "23:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "denver-colfax-dispensary": {
@@ -390,15 +318,6 @@
         ],
         "opens": "09:00",
         "closes": "23:00"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -470,15 +389,6 @@
         "opens": "08:00",
         "closes": "23:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "wheat-ridge-dispensary": {
@@ -513,15 +423,6 @@
         ],
         "opens": "08:00",
         "closes": "23:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -558,15 +459,6 @@
         "opens": "08:00",
         "closes": "23:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "aurora-peoria-st-dispensary": {
@@ -601,15 +493,6 @@
         ],
         "opens": "09:00",
         "closes": "23:00"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -646,15 +529,6 @@
         "opens": "08:00",
         "closes": "23:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "denver-rino-dispensary": {
@@ -689,15 +563,6 @@
         ],
         "opens": "09:00",
         "closes": "23:59"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -804,15 +669,6 @@
         "opens": "08:00",
         "closes": "23:00"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "08:00",
-        "closes": "20:00"
-      }
     ]
   },
   "denver-central-park-dispensary": {
@@ -847,15 +703,6 @@
         ],
         "opens": "08:00",
         "closes": "22:00"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -892,15 +739,6 @@
         "opens": "08:00",
         "closes": "22:00"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "pueblo-north-dispensary": {
@@ -935,15 +773,6 @@
         ],
         "opens": "08:00",
         "closes": "23:00"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -980,15 +809,6 @@
         "opens": "08:00",
         "closes": "21:45"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "breckenridge-dispensary": {
@@ -1023,15 +843,6 @@
         ],
         "opens": "08:00",
         "closes": "21:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -1068,15 +879,6 @@
         "opens": "08:00",
         "closes": "23:00"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "fort-collins-smithfield-dispensary": {
@@ -1111,15 +913,6 @@
         ],
         "opens": "08:00",
         "closes": "19:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "00:00",
-        "closes": "00:00"
       }
     ]
   },
@@ -1163,15 +956,6 @@
         "opens": "08:00",
         "closes": "21:00"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "08:00",
-        "closes": "20:00"
-      }
     ]
   },
   "denver-colorado-blvd-dispensary": {
@@ -1206,15 +990,6 @@
         ],
         "opens": "08:00",
         "closes": "23:59"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   },
@@ -1258,15 +1033,6 @@
         "opens": "09:00",
         "closes": "21:00"
       }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
-      }
     ]
   },
   "south-boulder-dispensary": {
@@ -1301,15 +1067,6 @@
         ],
         "opens": "08:00",
         "closes": "21:45"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "09:00",
-        "closes": "20:00"
       }
     ]
   }

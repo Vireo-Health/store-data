@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:25:46.077Z",
+  "generatedAt": "2026-12-27T19:48:18.776Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -54,21 +54,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-999-0401",
       "rating": 4.8,
-      "ratingCount": 1930
+      "ratingCount": 1961
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -123,18 +112,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-459-7143",
       "rating": 4.7,
       "ratingCount": 2621
@@ -192,21 +170,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2315
+      "ratingCount": 2316
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -261,18 +228,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
       "ratingCount": 441
@@ -330,21 +286,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5735
+      "ratingCount": 5736
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -399,21 +344,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-458-6950",
       "rating": 4.4,
-      "ratingCount": 998
+      "ratingCount": 999
     },
     "northwest-denver-dispensary": {
       "name": "Pecos",
@@ -468,18 +402,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-429-9196",
       "rating": 4.9,
       "ratingCount": 3761
@@ -537,21 +460,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-505-5887",
       "rating": 4.7,
-      "ratingCount": 546
+      "ratingCount": 545
     },
     "denver-colfax-dispensary": {
       "name": "Denver Colfax",
@@ -606,18 +518,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-458-6450",
       "rating": 4.7,
       "ratingCount": 627
@@ -733,21 +634,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-315-0032",
       "rating": 4.8,
-      "ratingCount": 231
+      "ratingCount": 233
     },
     "wheat-ridge-dispensary": {
       "name": "Denver Sheridan Blvd",
@@ -802,21 +692,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1180
+      "ratingCount": 1179
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -871,18 +750,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-480-0640",
       "rating": 4.6,
       "ratingCount": 924
@@ -940,18 +808,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-993-7548",
       "rating": 4.8,
       "ratingCount": 1787
@@ -1009,21 +866,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4610
+      "ratingCount": 4611
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -1078,21 +924,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-484-1662",
       "rating": 4.9,
-      "ratingCount": 2631
+      "ratingCount": 2632
     },
     "aspen-dispensary": {
       "name": "Aspen",
@@ -1208,7 +1043,7 @@
       "special": [],
       "phone": "303-484-8853",
       "rating": 4.8,
-      "ratingCount": 2452
+      "ratingCount": 2453
     },
     "cortez-dispensary": {
       "name": "Cortez",
@@ -1263,21 +1098,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2536
+      "ratingCount": 2537
     },
     "denver-central-park-dispensary": {
       "name": "Central Park",
@@ -1332,18 +1156,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-573-4735",
       "rating": 4.8,
       "ratingCount": 2065
@@ -1401,18 +1214,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-867-7867",
       "rating": 4.7,
       "ratingCount": 718
@@ -1470,18 +1272,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "719-306-0042",
       "rating": 4.9,
       "ratingCount": 2116
@@ -1539,18 +1330,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-446-5490",
       "rating": 4.7,
       "ratingCount": 195
@@ -1608,18 +1388,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-453-4900",
       "rating": 4.5,
       "ratingCount": 657
@@ -1677,21 +1446,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-225-5421",
       "rating": 4.5,
-      "ratingCount": 437
+      "ratingCount": 438
     },
     "fort-collins-smithfield-dispensary": {
       "name": "Fort Collins Smithfield",
@@ -1746,12 +1504,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": []
-        }
-      ],
+      "special": [],
       "phone": "970-225-5420",
       "rating": 4.1,
       "ratingCount": 663
@@ -1809,21 +1562,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 480,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "575-636-2480",
       "rating": 4.8,
-      "ratingCount": 742
+      "ratingCount": 741
     },
     "denver-colorado-blvd-dispensary": {
       "name": "Colorado Blvd",
@@ -1878,18 +1620,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-758-9114",
       "rating": 4.7,
       "ratingCount": 1780
@@ -1947,21 +1678,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "719-696-8279",
       "rating": 4.7,
-      "ratingCount": 2224
+      "ratingCount": 2223
     },
     "south-boulder-dispensary": {
       "name": "South Boulder",
@@ -2016,18 +1736,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-499-2898",
       "rating": 4.9,
       "ratingCount": 546
