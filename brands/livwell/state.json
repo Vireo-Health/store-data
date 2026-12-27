@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:25:16.591Z",
+  "generatedAt": "2026-12-27T19:47:28.423Z",
   "stores": {
     "berthoud-dispensary": {
       "name": "Berthoud",
@@ -54,21 +54,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-344-5060",
       "rating": 4.8,
-      "ratingCount": 3038
+      "ratingCount": 3040
     },
     "broomfield-dispensary": {
       "name": "Broomfield",
@@ -123,21 +112,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-756-2385",
       "rating": 4.9,
-      "ratingCount": 1304
+      "ratingCount": 1305
     },
     "denver-tech-center-dispensary": {
       "name": "Denver Tech Center",
@@ -192,21 +170,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-756-7881",
       "rating": 4.9,
-      "ratingCount": 5470
+      "ratingCount": 5471
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -261,18 +228,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-612-4343",
       "rating": 4.8,
       "ratingCount": 1923
@@ -330,18 +286,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-484-8380",
       "rating": 4.8,
       "ratingCount": 7625
@@ -399,18 +344,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-616-6007",
       "rating": 4.6,
       "ratingCount": 3802
@@ -468,21 +402,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-524-8273",
       "rating": 4.9,
-      "ratingCount": 3891
+      "ratingCount": 3892
     },
     "uptown-denver-dispensary": {
       "name": "Uptown",
@@ -537,21 +460,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-952-9150",
       "rating": 4.7,
-      "ratingCount": 1706
+      "ratingCount": 1705
     }
   }
 }
