@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:25:30.015Z",
+  "generatedAt": "2026-12-27T19:47:44.721Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -54,18 +54,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-400-1451",
       "rating": 4.5,
       "ratingCount": 1133
@@ -123,21 +112,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7705
+      "ratingCount": 7706
     },
     "glendale-dispensary": {
       "name": "Glendale",
@@ -192,18 +170,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(720) 519-0891",
       "rating": 4.8,
       "ratingCount": 2879
@@ -261,18 +228,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(720) 389-9179",
       "rating": 4.9,
       "ratingCount": 1165
@@ -330,21 +286,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 2003
+      "ratingCount": 2004
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -399,21 +344,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2663
+      "ratingCount": 2664
     },
     "north-denver-dispensary": {
       "name": "North Denver",
@@ -468,21 +402,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(720) 387-8952",
       "rating": 4.9,
-      "ratingCount": 3050
+      "ratingCount": 3051
     },
     "thornton-dispensary": {
       "name": "Thornton",
@@ -537,18 +460,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "970-480-0685",
       "rating": 4.5,
       "ratingCount": 1254
@@ -606,18 +518,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(970) 797-2155",
       "rating": 4.6,
       "ratingCount": 1019
@@ -675,18 +576,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
       "ratingCount": 789
@@ -744,18 +634,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(303) 651-0709",
       "rating": 4.8,
       "ratingCount": 1310
@@ -813,18 +692,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(720) 389-6313",
       "rating": 4.9,
       "ratingCount": 1726
@@ -882,18 +750,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(720) 340-4548",
       "rating": 4.9,
       "ratingCount": 501
@@ -951,18 +808,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(719) 465-3699",
       "rating": 4.9,
       "ratingCount": 975
@@ -1020,18 +866,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
       "ratingCount": 11640
@@ -1089,21 +924,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(719) 547-1009",
       "rating": 4.9,
-      "ratingCount": 1840
+      "ratingCount": 1841
     }
   }
 }
