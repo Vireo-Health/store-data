@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:26:49.136Z",
+  "generatedAt": "2026-12-27T19:49:49.514Z",
   "stores": [
     {
       "slug": "aurora",
@@ -9,7 +9,7 @@
       "state": "CO",
       "phone": "303-923-3971",
       "rating": 4.7,
-      "ratingCount": 3174,
+      "ratingCount": 3175,
       "lat": 39.68176,
       "lng": -104.8663757,
       "shopId": "7403",
@@ -67,18 +67,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -93,7 +82,7 @@
       "state": "CO",
       "phone": "303-301-7122",
       "rating": 4.7,
-      "ratingCount": 4335,
+      "ratingCount": 4347,
       "lat": 39.8485037,
       "lng": -104.9887352,
       "shopId": "7402",
@@ -151,18 +140,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
@@ -177,7 +155,7 @@
       "state": "CO",
       "phone": "720-204-7500",
       "rating": 4.8,
-      "ratingCount": 2046,
+      "ratingCount": 2049,
       "lat": 40.1614956,
       "lng": -105.0811735,
       "shopId": "7404",
@@ -235,18 +213,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "showInMap": true,
       "id": null,
       "type": null,
