@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:26:33.999Z",
+  "generatedAt": "2026-12-27T19:49:32.285Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -54,18 +54,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "303-997-4526",
       "rating": 4.3,
       "ratingCount": 1220
@@ -123,18 +112,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "719-465-3699",
       "rating": 4.9,
       "ratingCount": 975
@@ -192,21 +170,10 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-669-3515",
       "rating": 4.9,
-      "ratingCount": 2663
+      "ratingCount": 2664
     },
     "garden-city-dispensary": {
       "name": "Garden City - 2502 8th Ave",
@@ -261,18 +228,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
       "ratingCount": 789
@@ -330,18 +286,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(970) 616-6007",
       "rating": 4.6,
       "ratingCount": 3802
@@ -402,7 +347,7 @@
       "special": [],
       "phone": "(303) 484-8853",
       "rating": 4.8,
-      "ratingCount": 2452
+      "ratingCount": 2453
     },
     "fort-collins-smithfield-medical-dispensary": {
       "name": "Ft Collins - Smithfield",
@@ -457,12 +402,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": []
-        }
-      ],
+      "special": [],
       "phone": "(970) 225-5420",
       "rating": 4.1,
       "ratingCount": 663
@@ -520,18 +460,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "(970) 232-9034",
       "rating": 4.7,
       "ratingCount": 58
@@ -589,18 +518,7 @@
           }
         ]
       ],
-      "special": [
-        {
-          "date": "2026-12-25",
-          "segments": [
-            {
-              "open": 540,
-              "close": 1200,
-              "closesNextDay": false
-            }
-          ]
-        }
-      ],
+      "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
       "ratingCount": 441
