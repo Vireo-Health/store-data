@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:12:44.384Z",
+  "generatedAt": "2026-12-29T21:50:53.461Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2621
+      "ratingCount": 2622
     },
     "denver-dispensary": {
       "name": "DU Denver",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "303-975-6485",
       "rating": 4.9,
-      "ratingCount": 2318
+      "ratingCount": 2320
     },
     "brighton-dispensary": {
       "name": "Brighton",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 442
+      "ratingCount": 444
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "303-353-9993",
       "rating": 4.9,
-      "ratingCount": 5737
+      "ratingCount": 5736
     },
     "aurora-dispensary": {
       "name": "Aurora E 6th Ave",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "303-429-9196",
       "rating": 4.9,
-      "ratingCount": 3761
+      "ratingCount": 3763
     },
     "capitol-hill-dispensary": {
       "name": "Denver Capitol Hill",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1180
+      "ratingCount": 1182
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "303-993-7548",
       "rating": 4.8,
-      "ratingCount": 1787
+      "ratingCount": 1788
     },
     "aurora-buckley-dispensary": {
       "name": "Aurora Buckley",
@@ -984,8 +984,8 @@
       ],
       "special": [],
       "phone": "970-429-4365",
-      "rating": 4.4,
-      "ratingCount": 240
+      "rating": 4.5,
+      "ratingCount": 243
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -1043,7 +1043,7 @@
       "special": [],
       "phone": "303-484-8853",
       "rating": 4.8,
-      "ratingCount": 2454
+      "ratingCount": 2455
     },
     "cortez-dispensary": {
       "name": "Cortez",
@@ -1159,7 +1159,7 @@
       "special": [],
       "phone": "720-573-4735",
       "rating": 4.8,
-      "ratingCount": 2067
+      "ratingCount": 2068
     },
     "log-lane-village-dispensary": {
       "name": "Log Lane",
