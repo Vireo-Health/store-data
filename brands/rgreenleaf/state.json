@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:11:51.673Z",
+  "generatedAt": "2026-12-29T21:49:47.793Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 904
+      "ratingCount": 903
     },
     "dispensary-albuquerque-yale": {
       "name": "Yale",
