@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:47:15.606Z",
+  "generatedAt": "2026-12-29T00:11:51.673Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -1615,7 +1615,7 @@
       "state": "NM",
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 903,
+      "ratingCount": 904,
       "lat": 35.1345,
       "lng": -106.7095,
       "shopId": "westside",
@@ -1688,7 +1688,7 @@
       "state": "NM",
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 903,
+      "ratingCount": 904,
       "lat": 35.1345,
       "lng": -106.7095,
       "shopId": "westside",
@@ -1761,7 +1761,7 @@
       "state": "NM",
       "phone": "(505) 522-3613",
       "rating": 4.7,
-      "ratingCount": 362,
+      "ratingCount": 363,
       "lat": 35.0785,
       "lng": -106.6214,
       "shopId": "yale",
@@ -1834,7 +1834,7 @@
       "state": "NM",
       "phone": "(505) 522-3613",
       "rating": 4.7,
-      "ratingCount": 362,
+      "ratingCount": 363,
       "lat": 35.0785,
       "lng": -106.6214,
       "shopId": "yale",
