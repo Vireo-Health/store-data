@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:50:36.547Z",
+  "generatedAt": "2026-12-30T21:24:23.747Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-400-1451",
       "rating": 4.5,
-      "ratingCount": 1132
+      "ratingCount": 1133
     },
     "aurora-dispensary": {
       "name": "Aurora Southeast",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "(303) 699-1222",
       "rating": 4.8,
-      "ratingCount": 7709
+      "ratingCount": 7710
     },
     "glendale-dispensary": {
       "name": "Glendale",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "(720) 519-0891",
       "rating": 4.8,
-      "ratingCount": 2881
+      "ratingCount": 2882
     },
     "highlands-dispensary": {
       "name": "Highlands",
@@ -289,7 +289,7 @@
       "special": [],
       "phone": "(720) 535-6893",
       "rating": 4.9,
-      "ratingCount": 2004
+      "ratingCount": 2006
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -347,7 +347,7 @@
       "special": [],
       "phone": "(720) 669-3515",
       "rating": 4.9,
-      "ratingCount": 2668
+      "ratingCount": 2669
     },
     "north-denver-dispensary": {
       "name": "North Denver",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "(719) 465-3699",
       "rating": 4.9,
-      "ratingCount": 976
+      "ratingCount": 977
     },
     "manitou-springs-dispensary": {
       "name": "Manitou Springs",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11642
+      "ratingCount": 11643
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
