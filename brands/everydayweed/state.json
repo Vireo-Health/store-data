@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:24:39.587Z",
+  "generatedAt": "2026-12-31T21:24:41.068Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-999-0401",
       "rating": 4.8,
-      "ratingCount": 1985
+      "ratingCount": 1996
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2622
+      "ratingCount": 2624
     },
     "denver-dispensary": {
       "name": "DU Denver",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 445
+      "ratingCount": 444
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "303-429-9196",
       "rating": 4.9,
-      "ratingCount": 3763
+      "ratingCount": 3765
     },
     "capitol-hill-dispensary": {
       "name": "Denver Capitol Hill",
@@ -579,7 +579,7 @@
       "special": [],
       "phone": "970-480-0660",
       "rating": 4.6,
-      "ratingCount": 585
+      "ratingCount": 586
     },
     "mile-high-stadium-dispensary": {
       "name": "Denver Mile High",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4611
+      "ratingCount": 4612
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -1623,7 +1623,7 @@
       "special": [],
       "phone": "303-758-9114",
       "rating": 4.7,
-      "ratingCount": 1783
+      "ratingCount": 1782
     },
     "pueblo-dispensary": {
       "name": "Pueblo Thatcher",
@@ -1681,7 +1681,7 @@
       "special": [],
       "phone": "719-696-8279",
       "rating": 4.7,
-      "ratingCount": 2223
+      "ratingCount": 2224
     },
     "south-boulder-dispensary": {
       "name": "South Boulder",
