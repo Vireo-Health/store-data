@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:25:26.915Z",
+  "generatedAt": "2026-12-31T21:25:25.377Z",
   "stores": {
     "denver": {
       "name": "Denver",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-997-4526",
       "rating": 4.3,
-      "ratingCount": 1222
+      "ratingCount": 1223
     },
     "colorado-springs": {
       "name": "Colorado Springs",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "719-465-3699",
       "rating": 4.9,
-      "ratingCount": 977
+      "ratingCount": 980
     },
     "lakewood": {
       "name": "Lakewood",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "(970) 515-5839",
       "rating": 4.7,
-      "ratingCount": 789
+      "ratingCount": 790
     },
     "garden-city-medical-dispensary": {
       "name": "Garden City - 2647 8th Ave",
@@ -521,7 +521,7 @@
       "special": [],
       "phone": "720-668-9823",
       "rating": 4.7,
-      "ratingCount": 445
+      "ratingCount": 444
     }
   }
 }
