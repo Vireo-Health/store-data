@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:24:09.968Z",
+  "generatedAt": "2026-12-31T21:24:09.542Z",
   "stores": {
     "berthoud-dispensary": {
       "name": "Berthoud",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "720-756-7881",
       "rating": 4.9,
-      "ratingCount": 5468
+      "ratingCount": 5470
     },
     "federal-heights-dispensary": {
       "name": "Federal Heights",
