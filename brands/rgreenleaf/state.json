@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:23:56.398Z",
+  "generatedAt": "2026-12-31T21:23:53.244Z",
   "stores": {
     "dispensary-carlsbad": {
       "name": "Carlsbad",
@@ -173,7 +173,7 @@
       "special": [],
       "phone": "505-899-0511",
       "rating": 4.6,
-      "ratingCount": 644
+      "ratingCount": 645
     },
     "dispensary-grants": {
       "name": "Grants",
@@ -231,7 +231,7 @@
       "special": [],
       "phone": "(505) 287-5383",
       "rating": 4.7,
-      "ratingCount": 513
+      "ratingCount": 514
     },
     "dispensary-hobbs": {
       "name": "Hobbs",
