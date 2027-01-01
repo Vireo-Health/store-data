@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:23:53.244Z",
+  "generatedAt": "2027-01-01T21:41:42.850Z",
   "stores": [
     {
       "slug": "dispensary-carlsbad",
@@ -1615,7 +1615,7 @@
       "state": "NM",
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 903,
+      "ratingCount": 905,
       "lat": 35.1345,
       "lng": -106.7095,
       "shopId": "westside",
@@ -1688,7 +1688,7 @@
       "state": "NM",
       "phone": "(505) 200-9060",
       "rating": 4.5,
-      "ratingCount": 903,
+      "ratingCount": 905,
       "lat": 35.1345,
       "lng": -106.7095,
       "shopId": "westside",
