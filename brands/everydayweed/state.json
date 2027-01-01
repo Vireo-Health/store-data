@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:24:41.068Z",
+  "generatedAt": "2027-01-01T21:42:19.091Z",
   "stores": {
     "dispensary-commerce-city": {
       "name": "Commerce City",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-999-0401",
       "rating": 4.8,
-      "ratingCount": 1996
+      "ratingCount": 1997
     },
     "north-aurora-dispensary": {
       "name": "Aurora Montview",
@@ -115,7 +115,7 @@
       "special": [],
       "phone": "720-459-7143",
       "rating": 4.7,
-      "ratingCount": 2624
+      "ratingCount": 2626
     },
     "denver-dispensary": {
       "name": "DU Denver",
@@ -463,7 +463,7 @@
       "special": [],
       "phone": "720-505-5887",
       "rating": 4.7,
-      "ratingCount": 545
+      "ratingCount": 546
     },
     "denver-colfax-dispensary": {
       "name": "Denver Colfax",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "720-458-6650",
       "rating": 4.7,
-      "ratingCount": 1183
+      "ratingCount": 1185
     },
     "edgewater-dispensary": {
       "name": "Edgewater",
@@ -753,7 +753,7 @@
       "special": [],
       "phone": "970-480-0640",
       "rating": 4.6,
-      "ratingCount": 924
+      "ratingCount": 925
     },
     "aurora-peoria-st-dispensary": {
       "name": "Aurora Peoria",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "303-993-7548",
       "rating": 4.8,
-      "ratingCount": 1788
+      "ratingCount": 1789
     },
     "aurora-buckley-dispensary": {
       "name": "Aurora Buckley",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "303-366-1077",
       "rating": 4.9,
-      "ratingCount": 4612
+      "ratingCount": 4613
     },
     "denver-rino-dispensary": {
       "name": "RiNo",
@@ -985,7 +985,7 @@
       "special": [],
       "phone": "970-429-4365",
       "rating": 4.5,
-      "ratingCount": 243
+      "ratingCount": 246
     },
     "lakewood-dispensary": {
       "name": "Lakewood",
@@ -1101,7 +1101,7 @@
       "special": [],
       "phone": "970-565-9577",
       "rating": 4.9,
-      "ratingCount": 2537
+      "ratingCount": 2536
     },
     "denver-central-park-dispensary": {
       "name": "Central Park",
@@ -1333,7 +1333,7 @@
       "special": [],
       "phone": "720-446-5490",
       "rating": 4.7,
-      "ratingCount": 198
+      "ratingCount": 197
     },
     "breckenridge-dispensary": {
       "name": "Breckenridge",
@@ -1507,7 +1507,7 @@
       "special": [],
       "phone": "970-225-5420",
       "rating": 4.1,
-      "ratingCount": 664
+      "ratingCount": 665
     },
     "sunland-park-dispensary": {
       "name": "Sunland Park",
@@ -1622,8 +1622,8 @@
       ],
       "special": [],
       "phone": "303-758-9114",
-      "rating": 4.7,
-      "ratingCount": 1782
+      "rating": 4.8,
+      "ratingCount": 1784
     },
     "pueblo-dispensary": {
       "name": "Pueblo Thatcher",
@@ -1681,7 +1681,7 @@
       "special": [],
       "phone": "719-696-8279",
       "rating": 4.7,
-      "ratingCount": 2224
+      "ratingCount": 2225
     },
     "south-boulder-dispensary": {
       "name": "South Boulder",
@@ -1739,7 +1739,7 @@
       "special": [],
       "phone": "303-499-2898",
       "rating": 4.9,
-      "ratingCount": 550
+      "ratingCount": 552
     }
   }
 }
