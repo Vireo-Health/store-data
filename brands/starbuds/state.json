@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:24:26.876Z",
+  "generatedAt": "2027-01-01T21:42:07.250Z",
   "stores": {
     "south-aurora-quincy-ave": {
       "name": "Aurora Quincy Ave",
@@ -57,7 +57,7 @@
       "special": [],
       "phone": "303-400-1451",
       "rating": 4.5,
-      "ratingCount": 1133
+      "ratingCount": 1135
     },
     "aurora-dispensary": {
       "name": "Aurora Southeast",
@@ -405,7 +405,7 @@
       "special": [],
       "phone": "(720) 387-8952",
       "rating": 4.9,
-      "ratingCount": 3051
+      "ratingCount": 3053
     },
     "thornton-dispensary": {
       "name": "Thornton",
@@ -695,7 +695,7 @@
       "special": [],
       "phone": "(720) 389-6313",
       "rating": 4.9,
-      "ratingCount": 1728
+      "ratingCount": 1727
     },
     "niwot-dispensary": {
       "name": "Niwot",
@@ -811,7 +811,7 @@
       "special": [],
       "phone": "(719) 465-3699",
       "rating": 4.9,
-      "ratingCount": 980
+      "ratingCount": 981
     },
     "manitou-springs-dispensary": {
       "name": "Manitou Springs",
@@ -869,7 +869,7 @@
       "special": [],
       "phone": "(719) 375-0554",
       "rating": 4.7,
-      "ratingCount": 11643
+      "ratingCount": 11642
     },
     "pueblo-west-dispensary": {
       "name": "Pueblo West",
@@ -927,7 +927,7 @@
       "special": [],
       "phone": "(719) 547-1009",
       "rating": 4.9,
-      "ratingCount": 1843
+      "ratingCount": 1844
     }
   }
 }
